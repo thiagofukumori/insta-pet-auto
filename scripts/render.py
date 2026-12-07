@@ -76,14 +76,14 @@ body {{ font-family: Inter, 'Noto Color Emoji', sans-serif; background: {t['fund
 .conteudo {{ flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 40px; }}
 .emoji {{ font-size: 190px; line-height: 1; }}
 h1 {{ font-size: 96px; line-height: 1.05; font-weight: 800; letter-spacing: -2px; }}
-h2 {{ font-size: 68px; line-height: 1.1; font-weight: 800; letter-spacing: -1px; color: {t['destaque']}; }}
+h2 {{ font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -1px; color: {t['destaque']}; }}
 .sub {{ font-size: 44px; line-height: 1.3; font-weight: 600; color: {t['destaque']}; }}
 p {{ font-size: 46px; line-height: 1.45; }}
 ul {{ list-style: none; display: flex; flex-direction: column; gap: 26px; }}
 li {{ font-size: 44px; line-height: 1.3; font-weight: 600; padding-left: 64px; position: relative; }}
 li::before {{ content: ''; position: absolute; left: 0; top: 14px; width: 30px; height: 30px; border-radius: 50%;
              background: {t['secundaria']}; }}
-.cartao {{ background: rgba(255,255,255,.65); border-radius: 48px; padding: 64px; display: flex; flex-direction: column; gap: 28px;
+.cartao {{ background: rgba(255,255,255,.65); border-radius: 48px; padding: 48px 56px; display: flex; flex-direction: column; gap: 20px;
           border: 4px solid {t['destaque']}; }}
 .reveillon .cartao {{ background: rgba(255,255,255,.06); }}
 .codigo {{ display: inline-block; align-self: flex-start; background: {t['destaque']}; color: {t['fundo']}; font-weight: 800;
@@ -93,7 +93,7 @@ li::before {{ content: ''; position: absolute; left: 0; top: 14px; width: 30px; 
 .rodape {{ display: flex; justify-content: space-between; align-items: center; font-size: 30px; font-weight: 600; }}
 .foto {{ width: 100%; border-radius: 36px; object-fit: cover; background: #fff; display: block; }}
 .foto-capa {{ height: 560px; }}
-.foto-produto {{ height: 470px; object-fit: contain; }}
+.foto-produto {{ height: 400px; object-fit: contain; }}
 .barra {{ height: 10px; width: 160px; border-radius: 10px; background: {t['destaque']}; }}
 """
 
@@ -119,8 +119,8 @@ def corpo_slide(s, produtos):
                 else f'<div class="emoji" style="font-size:150px">{e(p["emoji"])}</div>')
         return (f'<div class="cartao">{topo}'
                 f'<h2>{e(p["nome"])}</h2><p>{e(p["descricao"])}</p>'
-                f'<div class="preco">{e(p["preco"])}*</div><div class="codigo">CÓDIGO {e(p["codigo"])}</div></div>'
-                f'<p style="font-size:28px;opacity:.7">*preço pode mudar, confira o valor atual no link</p>')
+                f'<div class="preco">{e(p["preco"])}*</div><div class="codigo">CÓDIGO {e(p["codigo"])}</div>'
+                f'<p style="font-size:26px;opacity:.7">*preço pode mudar, confira o valor atual no link</p></div>')
     if tipo == "cta":
         cods = "".join(f'<div class="codigo">{e(c)}</div>' for c in s["codigos"])
         return ('<div class="emoji">🔗</div><h1>Link na bio!</h1>'
