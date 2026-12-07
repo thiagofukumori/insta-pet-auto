@@ -66,7 +66,22 @@ def esperar_container(cid, token, limite=300):
     raise ErroAPI(f"container {cid} não ficou pronto em {limite}s")
 
 
+def publicar_reel(post, cfg, token, ig_id):
+    base = cfg["site_url"].rstrip("/") + f"/media/{post['id']}"
+    video, capa = f"{base}/reel.mp4", f"{base}/capa.jpg"
+    if not (url_ok(video) and url_ok(capa)):
+        print(f"vídeo do Reel ainda não está no ar ({video}); tento de novo na próxima execução")
+        return None
+    legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"])
+    cid = chamar("POST", f"{ig_id}/media", token, media_type="REELS", video_url=video,
+                 cover_url=capa, caption=legenda, share_to_feed="true")["id"]
+    esperar_container(cid, token, limite=900)
+    return chamar("POST", f"{ig_id}/media_publish", token, creation_id=cid)["id"]
+
+
 def publicar(post, cfg, token, ig_id):
+    if post.get("formato") == "reels":
+        return publicar_reel(post, cfg, token, ig_id)
     base_img = cfg["site_url"].rstrip("/") + f"/media/{post['id']}"
     urls = [f"{base_img}/{i}.jpg" for i in range(1, len(post["slides"]) + 1)]
     faltando = [u for u in urls if not url_ok(u)]

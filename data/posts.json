@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-09-reel-pet01",
+    "quando": "2026-12-09T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET01"
+    ],
+    "reel": {
+      "gancho": "Look de Natal pro seu pet 🎅",
+      "pontos": [
+        "Gorro, bandana ou pijama",
+        "Tecido leve pro calor",
+        "Foto de Natal garantida"
+      ]
+    },
+    "legenda": "Look de Natal pro seu pet 🎅\n\nRoupa de Natal para pet: gorro, bandana ou pijama, tecido leve pro calor, foto de Natal garantida.\n\n🔗 Link na bio, procure o código PET01.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-09-looks-de-natal",
     "quando": "2026-12-09T19:00:00-03:00",
     "tema": "natal",
@@ -11,7 +41,8 @@
         "tipo": "capa",
         "titulo": "Looks de Natal pro seu pet",
         "subtitulo": "Fofura garantida na foto da família",
-        "emoji": "🎅"
+        "emoji": "🎅",
+        "foto": "PET01"
       },
       {
         "tipo": "lista",
@@ -60,6 +91,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-10-reel-pet02",
+    "quando": "2026-12-10T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET02"
+    ],
+    "reel": {
+      "gancho": "Um presente por dia até o Natal 🎁",
+      "pontos": [
+        "Uma janelinha por dia",
+        "Petiscos e surpresas",
+        "Presente pronto pra dar"
+      ]
+    },
+    "legenda": "Um presente por dia até o Natal 🎁\n\nCalendário do advento pet: uma janelinha por dia, petiscos e surpresas, presente pronto pra dar.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#presentepet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-10-calendario-do-advento",
     "quando": "2026-12-10T19:00:00-03:00",
     "tema": "natal",
@@ -71,7 +131,8 @@
         "tipo": "capa",
         "titulo": "Calendário do advento… pra pet!",
         "subtitulo": "Uma surpresa por dia até o Natal",
-        "emoji": "🎁"
+        "emoji": "🎁",
+        "foto": "PET02"
       },
       {
         "tipo": "texto",
@@ -120,6 +181,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-11-reel-pet08",
+    "quando": "2026-12-11T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET08"
+    ],
+    "reel": {
+      "gancho": "Olha ele afundando na cama ☁️",
+      "pontos": [
+        "Borda alta que abraça",
+        "Pelúcia macia",
+        "Presente que ele usa todo dia"
+      ]
+    },
+    "legenda": "Olha ele afundando na cama ☁️\n\nCama nuvem / donut: borda alta que abraça, pelúcia macia, presente que ele usa todo dia.\n\n🔗 Link na bio, procure o código PET08.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#caminhapet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-11-cama-nuvem",
     "quando": "2026-12-11T19:00:00-03:00",
     "tema": "natal",
@@ -131,7 +221,8 @@
         "tipo": "capa",
         "titulo": "O presente que ele vai usar todo dia",
         "subtitulo": "Cama nuvem: o pet afunda e dorme",
-        "emoji": "☁️"
+        "emoji": "☁️",
+        "foto": "PET08"
       },
       {
         "tipo": "lista",
@@ -180,6 +271,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-12-reel-pet10",
+    "quando": "2026-12-12T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET10"
+    ],
+    "reel": {
+      "gancho": "Seu sofá vai agradecer 🛋️",
+      "pontos": [
+        "Gato arranha por instinto",
+        "Sisal resistente",
+        "Base firme e alta"
+      ]
+    },
+    "legenda": "Seu sofá vai agradecer 🛋️\n\nArranhador / torre para gatos: gato arranha por instinto, sisal resistente, base firme e alta.\n\n🔗 Link na bio, procure o código PET10.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#gatos",
+      "#gatosdoinstagram"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-12-arranhador-salva-sofa",
     "quando": "2026-12-12T19:00:00-03:00",
     "tema": "natal",
@@ -191,7 +311,8 @@
         "tipo": "capa",
         "titulo": "Seu sofá agradece",
         "subtitulo": "Arranhador: o presente que todo gato precisa",
-        "emoji": "🐾"
+        "emoji": "🐾",
+        "foto": "PET10"
       },
       {
         "tipo": "texto",
@@ -237,6 +358,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-13-reel-pet03",
+    "quando": "2026-12-13T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET03"
+    ],
+    "reel": {
+      "gancho": "O petisco que todo gato ama 🐱",
+      "pontos": [
+        "Cremoso e lambível",
+        "Ajuda a dar remédio",
+        "Hidrata no calor"
+      ]
+    },
+    "legenda": "O petisco que todo gato ama 🐱\n\nPetisco cremoso para gatos: cremoso e lambível, ajuda a dar remédio, hidrata no calor.\n\n🔗 Link na bio, procure o código PET03.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#gatos",
+      "#gatosdoinstagram"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-13-petisco-cremoso-gato",
     "quando": "2026-12-13T19:00:00-03:00",
     "tema": "natal",
@@ -248,7 +398,8 @@
         "tipo": "capa",
         "titulo": "O petisco que meu gato pede todo dia",
         "subtitulo": "Cremoso, lambível e irresistível",
-        "emoji": "🐱"
+        "emoji": "🐱",
+        "foto": "PET03"
       },
       {
         "tipo": "lista",
@@ -365,6 +516,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-15-reel-pet11",
+    "quando": "2026-12-15T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET11"
+    ],
+    "reel": {
+      "gancho": "Pet entediado? Dá isso pra ele 🎾",
+      "pontos": [
+        "Gasta energia física",
+        "Estimula a mente",
+        "Menos bagunça em casa"
+      ]
+    },
+    "legenda": "Pet entediado? Dá isso pra ele 🎾\n\nBrinquedo interativo: gasta energia física, estimula a mente, menos bagunça em casa.\n\n🔗 Link na bio, procure o código PET11.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-15-brinquedo-interativo",
     "quando": "2026-12-15T19:00:00-03:00",
     "tema": "natal",
@@ -376,7 +556,8 @@
         "tipo": "capa",
         "titulo": "Pet entediado faz bagunça",
         "subtitulo": "Brinquedos interativos resolvem",
-        "emoji": "🎾"
+        "emoji": "🎾",
+        "foto": "PET11"
       },
       {
         "tipo": "lista",
@@ -435,7 +616,8 @@
         "tipo": "capa",
         "titulo": "Foto de Natal com o pet",
         "subtitulo": "5 dicas pra acertar o clique",
-        "emoji": "📸"
+        "emoji": "📸",
+        "foto": "PET01"
       },
       {
         "tipo": "lista",
@@ -679,7 +861,8 @@
         "tipo": "capa",
         "titulo": "Férias sem tédio pro pet",
         "subtitulo": "Rotina muda, ele sente",
-        "emoji": "🏖️"
+        "emoji": "🏖️",
+        "foto": "PET11"
       },
       {
         "tipo": "lista",
@@ -730,7 +913,8 @@
         "tipo": "capa",
         "titulo": "Última chamada!",
         "subtitulo": "Look de Natal pro seu pet",
-        "emoji": "⏳"
+        "emoji": "⏳",
+        "foto": "PET01"
       },
       {
         "tipo": "texto",
@@ -769,6 +953,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-26-reel-pet05",
+    "quando": "2026-12-26T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [
+      "PET05"
+    ],
+    "reel": {
+      "gancho": "Seu pet tem medo de fogos? 🎆",
+      "pontos": [
+        "Pressão suave no corpo",
+        "Pode ajudar a acalmar",
+        "Coloque antes dos fogos"
+      ]
+    },
+    "legenda": "Seu pet tem medo de fogos? 🎆\n\nColete antiestresse: pressão suave no corpo, pode ajudar a acalmar, coloque antes dos fogos.\n\n🔗 Link na bio, procure o código PET05.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#fogosepets",
+      "#reveillonpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-26-medo-de-fogos",
     "quando": "2026-12-26T19:00:00-03:00",
     "tema": "reveillon",
@@ -780,7 +993,8 @@
         "tipo": "capa",
         "titulo": "Seu pet tem medo de fogos?",
         "subtitulo": "Prepare-se antes do Réveillon",
-        "emoji": "🎆"
+        "emoji": "🎆",
+        "foto": "PET05"
       },
       {
         "tipo": "lista",
@@ -829,6 +1043,36 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-27-reel-pet06",
+    "quando": "2026-12-27T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [
+      "PET06"
+    ],
+    "reel": {
+      "gancho": "Vai viajar? A ração sai no horário ⏰",
+      "pontos": [
+        "Horários programados",
+        "Porções certinhas",
+        "Combine com alguém de confiança"
+      ]
+    },
+    "legenda": "Vai viajar? A ração sai no horário ⏰\n\nComedouro automático: horários programados, porções certinhas, combine com alguém de confiança.\n\n🔗 Link na bio, procure o código PET06.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#viajarcompet",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-27-comedouro-automatico-viagem",
     "quando": "2026-12-27T19:00:00-03:00",
     "tema": "reveillon",
@@ -840,7 +1084,8 @@
         "tipo": "capa",
         "titulo": "Vai viajar no fim de ano?",
         "subtitulo": "Quem alimenta seu pet?",
-        "emoji": "⏰"
+        "emoji": "⏰",
+        "foto": "PET06"
       },
       {
         "tipo": "lista",
@@ -887,6 +1132,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-28-reel-pet09",
+    "quando": "2026-12-28T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [
+      "PET09"
+    ],
+    "reel": {
+      "gancho": "Passeio com o pet nas costas 🎒",
+      "pontos": [
+        "Mãos livres",
+        "Pet seguro e ventilado",
+        "Ótima pra viagens"
+      ]
+    },
+    "legenda": "Passeio com o pet nas costas 🎒\n\nMochila de transporte: mãos livres, pet seguro e ventilado, ótima pra viagens.\n\n🔗 Link na bio, procure o código PET09.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#viajarcompet",
+      "#petviajante"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-28-viajar-com-pet",
     "quando": "2026-12-28T19:00:00-03:00",
     "tema": "reveillon",
@@ -898,7 +1172,8 @@
         "tipo": "capa",
         "titulo": "Como levar o pet na viagem",
         "subtitulo": "Checklist rápido",
-        "emoji": "🎒"
+        "emoji": "🎒",
+        "foto": "PET09"
       },
       {
         "tipo": "lista",
@@ -1063,6 +1338,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-02-reel-pet04",
+    "quando": "2027-01-02T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET04"
+    ],
+    "reel": {
+      "gancho": "Seu gato bebe pouca água? 💧",
+      "pontos": [
+        "Água sempre corrente",
+        "Atrai a curiosidade do gato",
+        "Ajuda na hidratação no calor"
+      ]
+    },
+    "legenda": "Seu gato bebe pouca água? 💧\n\nFonte bebedouro para gatos: água sempre corrente, atrai a curiosidade do gato, ajuda na hidratação no calor.\n\n🔗 Link na bio, procure o código PET04.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#gatos",
+      "#verao"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-02-gato-bebe-pouca-agua",
     "quando": "2027-01-02T19:00:00-03:00",
     "tema": "verao",
@@ -1074,7 +1378,8 @@
         "tipo": "capa",
         "titulo": "Seu gato bebe pouca água?",
         "subtitulo": "Isso pode ajudar",
-        "emoji": "💧"
+        "emoji": "💧",
+        "foto": "PET04"
       },
       {
         "tipo": "texto",
@@ -1120,6 +1425,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-04-reel-pet07",
+    "quando": "2027-01-04T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET07"
+    ],
+    "reel": {
+      "gancho": "Refresco pro pet sem gastar energia 🧊",
+      "pontos": [
+        "Gela sem tomada",
+        "É só colocar no chão",
+        "Alívio nos dias quentes"
+      ]
+    },
+    "legenda": "Refresco pro pet sem gastar energia 🧊\n\nTapete gelado: gela sem tomada, é só colocar no chão, alívio nos dias quentes.\n\n🔗 Link na bio, procure o código PET07.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#verao",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-04-refrescar-pet-verao",
     "quando": "2027-01-04T19:00:00-03:00",
     "tema": "verao",
@@ -1131,7 +1465,8 @@
         "tipo": "capa",
         "titulo": "3 jeitos de refrescar seu pet",
         "subtitulo": "Verão sem sofrimento",
-        "emoji": "🧊"
+        "emoji": "🧊",
+        "foto": "PET07"
       },
       {
         "tipo": "lista",
@@ -1179,6 +1514,36 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-06-reel-pet12",
+    "quando": "2027-01-06T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET12"
+    ],
+    "reel": {
+      "gancho": "Olha quanto pelo saiu 😱",
+      "pontos": [
+        "Troca de pelo no verão",
+        "Escovação rápida",
+        "Menos pelo no sofá"
+      ]
+    },
+    "legenda": "Olha quanto pelo saiu 😱\n\nRemovedor de pelos: troca de pelo no verão, escovação rápida, menos pelo no sofá.\n\n🔗 Link na bio, procure o código PET12.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#verao",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-06-troca-de-pelo",
     "quando": "2027-01-06T19:00:00-03:00",
     "tema": "verao",
@@ -1190,7 +1555,8 @@
         "tipo": "capa",
         "titulo": "Pelo pela casa toda?",
         "subtitulo": "É a troca de pelo do verão",
-        "emoji": "🧹"
+        "emoji": "🧹",
+        "foto": "PET12"
       },
       {
         "tipo": "lista",
@@ -1232,6 +1598,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-08-reel-pet13",
+    "quando": "2027-01-08T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET13"
+    ],
+    "reel": {
+      "gancho": "Pelagem mais bonita? 🐟",
+      "pontos": [
+        "Ômega 3 para pets",
+        "Popular pra pele e pelo",
+        "Consulte o veterinário antes"
+      ]
+    },
+    "legenda": "Pelagem mais bonita? 🐟\n\nSuplemento ômega 3: ômega 3 para pets, popular pra pele e pelo, consulte o veterinário antes.\n\n🔗 Link na bio, procure o código PET13.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-08-omega-3-pets",
     "quando": "2027-01-08T19:00:00-03:00",
     "tema": "verao",
@@ -1243,7 +1638,8 @@
         "tipo": "capa",
         "titulo": "Ômega 3 para pets",
         "subtitulo": "O que é e pra que serve",
-        "emoji": "🐟"
+        "emoji": "🐟",
+        "foto": "PET13"
       },
       {
         "tipo": "texto",
@@ -1285,6 +1681,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-10-reel-pet14",
+    "quando": "2027-01-10T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET14"
+    ],
+    "reel": {
+      "gancho": "Achadinho pra quem tem filhote 🧻",
+      "pontos": [
+        "Pacote grande rende mais",
+        "Opção lavável",
+        "Casa mais limpa"
+      ]
+    },
+    "legenda": "Achadinho pra quem tem filhote 🧻\n\nTapete higiênico: pacote grande rende mais, opção lavável, casa mais limpa.\n\n🔗 Link na bio, procure o código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#cachorros",
+      "#filhote"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-10-tapete-higienico",
     "quando": "2027-01-10T19:00:00-03:00",
     "tema": "verao",
@@ -1296,7 +1721,8 @@
         "tipo": "capa",
         "titulo": "Tapete higiênico",
         "subtitulo": "Lavável ou descartável?",
-        "emoji": "🧻"
+        "emoji": "🧻",
+        "foto": "PET14"
       },
       {
         "tipo": "lista",

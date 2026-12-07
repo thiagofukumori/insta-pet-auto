@@ -21,6 +21,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
 MIDIA = RAIZ / "docs" / "media"
 FONTES = RAIZ / "assets" / "fonts"
+FOTOS = RAIZ / "assets" / "produtos"
+EXT_FOTO = {".jpg", ".jpeg", ".png", ".webp"}
+EXT_VIDEO = {".mp4", ".mov", ".m4v", ".webm"}
 W, H = 1080, 1350
 
 TEMAS = {
@@ -31,6 +34,25 @@ TEMAS = {
 }
 
 e = html.escape
+
+
+def fotos_produto(codigo):
+    """Fotos em assets/produtos/<codigo>/, em ordem alfabética (ex.: 1.jpg, 2.jpg)."""
+    pasta = FOTOS / codigo
+    return sorted(p for p in pasta.glob("*") if p.suffix.lower() in EXT_FOTO) if pasta.exists() else []
+
+
+def videos_produto(codigo):
+    pasta = FOTOS / codigo
+    return sorted(p for p in pasta.glob("*") if p.suffix.lower() in EXT_VIDEO) if pasta.exists() else []
+
+
+def assinatura_arquivos(arquivos):
+    h = hashlib.sha256()
+    for a in arquivos:
+        h.update(a.name.encode())
+        h.update(hashlib.sha256(a.read_bytes()).digest())
+    return h.hexdigest()
 
 
 def chrome_bin():
@@ -69,6 +91,9 @@ li::before {{ content: ''; position: absolute; left: 0; top: 14px; width: 30px; 
 .preco {{ font-size: 48px; font-weight: 700; color: {t['secundaria']}; }}
 .cta-codigos {{ display: flex; flex-wrap: wrap; gap: 20px; }}
 .rodape {{ display: flex; justify-content: space-between; align-items: center; font-size: 30px; font-weight: 600; }}
+.foto {{ width: 100%; border-radius: 36px; object-fit: cover; background: #fff; display: block; }}
+.foto-capa {{ height: 560px; }}
+.foto-produto {{ height: 470px; object-fit: contain; }}
 .barra {{ height: 10px; width: 160px; border-radius: 10px; background: {t['destaque']}; }}
 """
 
@@ -76,7 +101,10 @@ li::before {{ content: ''; position: absolute; left: 0; top: 14px; width: 30px; 
 def corpo_slide(s, produtos):
     tipo = s["tipo"]
     if tipo == "capa":
-        return (f'<div class="emoji">{e(s["emoji"])}</div><div class="barra"></div>'
+        foto = fotos_produto(s["foto"])[:1] if s.get("foto") else []
+        topo = (f'<img class="foto foto-capa" src="{foto[0].as_uri()}">' if foto
+                else f'<div class="emoji">{e(s["emoji"])}</div>')
+        return (f'{topo}<div class="barra"></div>'
                 f'<h1>{e(s["titulo"])}</h1><div class="sub">{e(s["subtitulo"])}</div>')
     if tipo == "lista":
         itens = "".join(f"<li>{e(i)}</li>" for i in s["itens"])
@@ -86,7 +114,10 @@ def corpo_slide(s, produtos):
                 f'<h2>{e(s["titulo"])}</h2><p>{e(s["texto"])}</p>')
     if tipo == "produto":
         p = produtos[s["codigo"]]
-        return (f'<div class="cartao"><div class="emoji" style="font-size:150px">{e(p["emoji"])}</div>'
+        foto = fotos_produto(p["codigo"])[:1]
+        topo = (f'<img class="foto foto-produto" src="{foto[0].as_uri()}">' if foto
+                else f'<div class="emoji" style="font-size:150px">{e(p["emoji"])}</div>')
+        return (f'<div class="cartao">{topo}'
                 f'<h2>{e(p["nome"])}</h2><p>{e(p["descricao"])}</p>'
                 f'<div class="preco">{e(p["preco"])}*</div><div class="codigo">CÓDIGO {e(p["codigo"])}</div></div>'
                 f'<p style="font-size:28px;opacity:.7">*faixa aproximada, confira o preço atual no link</p>')
@@ -140,11 +171,12 @@ def main():
     for post in posts:
         if args and args[0] not in ("--todos",) and post["id"] not in args:
             continue
-        if post["status"] == "publicado":
+        if post["status"] == "publicado" or post.get("formato") == "reels":
             continue
         assinatura = hashlib.sha256(json.dumps(
             [post["slides"], post.get("tema"), cfg["perfil"], cfg["nome_marca"],
              [produtos[c] | {"link_afiliado": ""} for c in post["produtos"]],
+             [assinatura_arquivos(fotos_produto(c)) for c in post["produtos"]],
              Path(__file__).read_text(encoding="utf-8")], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         arq_hash = MIDIA / post["id"] / ".assinatura"
         if not args and arq_hash.exists() and arq_hash.read_text() == assinatura:

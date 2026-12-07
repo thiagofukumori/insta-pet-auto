@@ -3,7 +3,7 @@ name: Gerar imagens e site
 on:
   push:
     branches: [main]
-    paths: ["data/**", "scripts/render.py", "scripts/build_site.py", "assets/**"]
+    paths: ["data/**", "scripts/render.py", "scripts/reel.py", "scripts/build_site.py", "assets/**"]
   workflow_dispatch:
 
 permissions:
@@ -25,10 +25,12 @@ jobs:
           python-version: "3.12"
       - name: Instalar dependências
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji ffmpeg
           pip install -q pillow
       - name: Renderizar carrosséis
         run: python scripts/render.py
+      - name: Gerar Reels
+        run: python scripts/reel.py
       - name: Gerar páginas
         run: python scripts/build_site.py
       - name: Salvar no repositório

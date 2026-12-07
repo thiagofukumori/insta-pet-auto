@@ -48,6 +48,16 @@ Settings → Secrets and variables → Actions → New repository secret:
 ### 5. Testar
 Actions → **Publicar no Instagram** → Run workflow com "Só testar o token" marcado. O log deve mostrar `conta: @seuperfil`.
 
+## Fotos e vídeos dos produtos
+
+Coloque os arquivos em `assets/produtos/<CÓDIGO>/` (ex.: `assets/produtos/PET05/1.jpg`):
+
+- **Fotos** (`.jpg`, `.png`, `.webp`): a primeira aparece na capa e no slide do produto. Todas entram no Reel.
+- **Vídeo de uso** (`.mp4`, `.mov`): se existir, o Reel usa esse vídeo (até 45s, ajustado para 9:16) entre a abertura e o cartão final.
+- Sem foto nem vídeo, o Reel daquele produto não é gerado nem publicado. O carrossel sai com o emoji.
+
+Cada produto tem um Reel às 12h no dia do seu carrossel (posts com `"formato": "reels"`).
+
 ## Uso no dia a dia
 
 - **Revisar**: abra `site_url/previa.html`.
