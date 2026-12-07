@@ -99,14 +99,14 @@
       "PET02"
     ],
     "reel": {
-      "gancho": "Um presente por dia até o Natal 🎁",
+      "gancho": "Presente de Natal pro seu cão 🎁",
       "pontos": [
-        "Uma janelinha por dia",
-        "Petiscos e surpresas",
-        "Presente pronto pra dar"
+        "Biscoitos e petiscos gourmet",
+        "Já vem pronta pra presentear",
+        "Ótima pro amigo secreto"
       ]
     },
-    "legenda": "Um presente por dia até o Natal 🎁\n\nCalendário do advento pet: uma janelinha por dia, petiscos e surpresas, presente pronto pra dar.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "legenda": "Presente de Natal pro seu cão 🎁\n\nCesta de Natal para cachorro: biscoitos e petiscos gourmet, já vem pronta pra presentear.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
     "hashtags": [
       "#pets",
       "#achadinhospet",
@@ -129,25 +129,25 @@
     "slides": [
       {
         "tipo": "capa",
-        "titulo": "Calendário do advento… pra pet!",
-        "subtitulo": "Uma surpresa por dia até o Natal",
+        "titulo": "Presente de Natal pro seu cão",
+        "subtitulo": "Cesta com biscoitos e petiscos gourmet",
         "emoji": "🎁",
         "foto": "PET02"
       },
       {
         "tipo": "texto",
-        "titulo": "Como funciona",
-        "texto": "Cada janelinha esconde um petisco ou brinquedo. Você abre uma por dia com o seu pet até o dia 25.",
-        "emoji": "🗓️"
+        "titulo": "Por que é um ótimo presente",
+        "texto": "Já vem pronta e embalada: é só entregar. Agrada o cachorro e quem cuida dele.",
+        "emoji": "🎄"
       },
       {
         "tipo": "lista",
-        "titulo": "Por que é um ótimo presente",
+        "titulo": "Ideal para",
         "itens": [
-          "Vem pronto pra presentear",
-          "Rende conteúdo todo dia",
-          "Serve pra cães e gatos",
-          "Agrada quem tem pet e você não sabe o que dar"
+          "Amigo secreto de quem tem pet",
+          "Presentear o cão da família",
+          "Lembrancinha de fim de ano",
+          "Mimar o seu no Natal"
         ]
       },
       {
@@ -161,7 +161,7 @@
         ]
       }
     ],
-    "legenda": "🎁 Presente pra quem tem pet (e você não sabe o que dar)\n\nO calendário do advento chegou ao mundo pet: uma janelinha por dia com petisco ou brinquedo até o Natal. Ótimo pra dar de presente ou pra curtir com o seu.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "legenda": "🎁 Presente pra quem tem pet (e você não sabe o que dar)\n\nCesta de Natal com biscoitos e petiscos gourmet: chega pronta pra presentear e agrada o cachorro e o dono. Ótima ideia pro amigo secreto!\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
     "hashtags": [
       "#pets",
       "#achadinhospet",
@@ -466,23 +466,23 @@
         "tipo": "lista",
         "titulo": "Até R$ 50",
         "itens": [
-          "Petisco cremoso para gatos (PET03)",
-          "Roupinha de Natal (PET01)"
+          "Gorro + bandana de Natal (PET01)",
+          "Cesta de Natal para cachorro (PET02)",
+          "Cama nuvem 50 cm (PET08)"
         ]
       },
       {
         "tipo": "lista",
-        "titulo": "De R$ 50 a R$ 150",
+        "titulo": "De R$ 50 a R$ 100",
         "itens": [
-          "Calendário do advento pet (PET02)",
-          "Cama nuvem (PET08)"
+          "Petisco cremoso Nutrisco (PET03)"
         ]
       },
       {
         "tipo": "lista",
         "titulo": "Presentão",
         "itens": [
-          "Arranhador / torre para gatos (PET10)"
+          "Arranhador torre com casinha (PET10)"
         ]
       },
       {
@@ -801,7 +801,7 @@
       {
         "tipo": "capa",
         "titulo": "Amigo secreto de quem tem pet",
-        "subtitulo": "Ideias até ~R$ 50",
+        "subtitulo": "Ideias até R$ 60",
         "emoji": "🎄"
       },
       {

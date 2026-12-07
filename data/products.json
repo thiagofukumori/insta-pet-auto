@@ -1,16 +1,198 @@
 [
-  {"codigo": "PET01", "nome": "Roupa de Natal para pet", "descricao": "Gorro, bandana ou pijama natalino", "preco": "R$ 20 a R$ 70", "emoji": "🎅", "link_afiliado": ""},
-  {"codigo": "PET02", "nome": "Calendário do advento pet", "descricao": "Kit presente com petiscos", "preco": "R$ 40 a R$ 120", "emoji": "🎁", "link_afiliado": ""},
-  {"codigo": "PET03", "nome": "Petisco cremoso para gatos", "descricao": "Sachê lambível em kit", "preco": "R$ 15 a R$ 60", "emoji": "🐱", "link_afiliado": ""},
-  {"codigo": "PET04", "nome": "Fonte bebedouro para gatos", "descricao": "Água corrente e filtrada", "preco": "R$ 60 a R$ 180", "emoji": "💧", "link_afiliado": ""},
-  {"codigo": "PET05", "nome": "Colete antiestresse", "descricao": "Ajuda a acalmar com fogos e trovões", "preco": "R$ 40 a R$ 150", "emoji": "🎆", "link_afiliado": ""},
-  {"codigo": "PET06", "nome": "Comedouro automático", "descricao": "Programável, ideal para viagens", "preco": "R$ 120 a R$ 350", "emoji": "⏰", "link_afiliado": ""},
-  {"codigo": "PET07", "nome": "Tapete gelado", "descricao": "Refresca sem energia elétrica", "preco": "R$ 40 a R$ 120", "emoji": "🧊", "link_afiliado": ""},
-  {"codigo": "PET08", "nome": "Cama nuvem / donut", "descricao": "Pelúcia macia que abraça o pet", "preco": "R$ 60 a R$ 200", "emoji": "☁️", "link_afiliado": ""},
-  {"codigo": "PET09", "nome": "Mochila de transporte", "descricao": "Para passeios e viagens", "preco": "R$ 60 a R$ 250", "emoji": "🎒", "link_afiliado": ""},
-  {"codigo": "PET10", "nome": "Arranhador / torre para gatos", "descricao": "Salva o sofá e gasta energia", "preco": "R$ 80 a R$ 400", "emoji": "🐾", "link_afiliado": ""},
-  {"codigo": "PET11", "nome": "Brinquedo interativo", "descricao": "Bola automática, comedouro lento ou tapete de lamber", "preco": "R$ 25 a R$ 120", "emoji": "🎾", "link_afiliado": ""},
-  {"codigo": "PET12", "nome": "Removedor de pelos", "descricao": "Luva, escova ou rolo tira-pelo", "preco": "R$ 20 a R$ 80", "emoji": "🧹", "link_afiliado": ""},
-  {"codigo": "PET13", "nome": "Suplemento ômega 3", "descricao": "Para pele e pelagem", "preco": "R$ 40 a R$ 150", "emoji": "🐟", "link_afiliado": ""},
-  {"codigo": "PET14", "nome": "Tapete higiênico", "descricao": "Lavável ou pacote grande", "preco": "R$ 30 a R$ 120", "emoji": "🧻", "link_afiliado": ""}
+  {
+    "codigo": "PET01",
+    "nome": "Gorro + bandana de Papai Noel",
+    "descricao": "Kit natalino para cães e gatos",
+    "preco": "R$ 35",
+    "emoji": "🎅",
+    "link_afiliado": "https://meli.la/2kx2gdu",
+    "anuncio": "https://produto.mercadolivre.com.br/MLB-7902286866",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_914720-MLB120370619535_102026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_795802-MLA118694835958_102026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_803669-MLB118694236784_102026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET02",
+    "nome": "Cesta de Natal para cachorro",
+    "descricao": "Biscoitos e petiscos gourmet",
+    "preco": "R$ 39",
+    "emoji": "🎁",
+    "link_afiliado": "https://meli.la/1ghThpA",
+    "anuncio": "https://produto.mercadolivre.com.br/MLB-8022396034",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_621935-MLB121917090635_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_968604-MLA121092515850_122026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_637628-MLB120160966704_112026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET03",
+    "nome": "Petisco cremoso Nutrisco",
+    "descricao": "Kit com 6 sabores para gatos",
+    "preco": "R$ 59",
+    "emoji": "🐱",
+    "link_afiliado": "https://meli.la/1kiErSY",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB66617451",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_932274-MLA117654277303_092026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_793713-MLA118027835531_092026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_958598-MLA107903913744_032026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET04",
+    "nome": "Fonte bebedouro com torneira",
+    "descricao": "Silenciosa, para gatos e cães",
+    "preco": "R$ 42",
+    "emoji": "💧",
+    "link_afiliado": "https://meli.la/2N2hVQ4",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB72111742",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_915734-MLA120627444804_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_693731-MLA120367461530_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_673928-MLA120627534568_112026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET05",
+    "nome": "Colete antiestresse Calm Pet",
+    "descricao": "Pressão suave para fogos e trovões",
+    "preco": "R$ 181",
+    "emoji": "🎆",
+    "link_afiliado": "https://meli.la/2T89Uhz",
+    "anuncio": "https://produto.mercadolivre.com.br/MLB-4029973499",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_796934-MLB93705318887_092025-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_915039-MLB83420778682_042025-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_963142-MLB83420778688_042025-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET06",
+    "nome": "Comedouro automático Newpet 4L",
+    "descricao": "Programável, com gravação de voz e app",
+    "preco": "R$ 197",
+    "emoji": "⏰",
+    "link_afiliado": "https://meli.la/23SySWx",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB48883369",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_915860-MLA114029791269_072026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_905979-MLA121561304441_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_869336-MLA113458501801_062026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET07",
+    "nome": "Tapete gelado Wave Jambo",
+    "descricao": "Grande, 90x60 cm, sem energia",
+    "preco": "R$ 64",
+    "emoji": "🧊",
+    "link_afiliado": "https://meli.la/2nnr36m",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB44953701",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_694220-MLA117750088901_092026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_662859-MLA104336877066_012026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_884396-MLA82625817715_022025-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET08",
+    "nome": "Cama nuvem 50 cm",
+    "descricao": "Ninho redondo de pelúcia macia",
+    "preco": "R$ 49",
+    "emoji": "☁️",
+    "link_afiliado": "https://meli.la/1yAnMtV",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB62228033",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_737397-MLA109543282290_042026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_853685-MLA120653074580_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_845361-MLA109543341996_042026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET09",
+    "nome": "Mochila de transporte visão 360",
+    "descricao": "Panorâmica e ventilada, gato ou cão",
+    "preco": "R$ 65",
+    "emoji": "🎒",
+    "link_afiliado": "https://meli.la/1X1b7Kg",
+    "anuncio": "https://produto.mercadolivre.com.br/MLB-6420384454",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_648724-MLB118566742333_102026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_899822-MLA118626280974_102026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_707925-MLB108254120473_032026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET10",
+    "nome": "Arranhador torre com casinha",
+    "descricao": "Plataformas e brinquedos para gatos",
+    "preco": "R$ 235",
+    "emoji": "🐾",
+    "link_afiliado": "https://meli.la/1Vv7cKS",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB52692826",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_802706-MLA96123117571_102025-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_923511-MLA121532761405_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_658086-MLA88118992409_072025-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET11",
+    "nome": "Comedouro lento puzzle",
+    "descricao": "Brinquedo interativo para cães",
+    "preco": "R$ 31",
+    "emoji": "🎾",
+    "link_afiliado": "https://meli.la/1CvJs7h",
+    "anuncio": "https://produto.mercadolivre.com.br/MLB-3321123402",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_646307-MLB118721443991_102026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_618427-MLB54455724625_032023-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_930040-MLB54457892366_032023-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET12",
+    "nome": "Escova autolimpante",
+    "descricao": "Remove pelos soltos com um clique",
+    "preco": "R$ 22",
+    "emoji": "🧹",
+    "link_afiliado": "https://meli.la/132SHNS",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB78608903",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_749650-MLA115385879620_082026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_762692-MLA122978806901_122026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_815696-MLA116804168501_082026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET13",
+    "nome": "Ômega 3 Dog Organnact",
+    "descricao": "Suplemento para pele e pelagem",
+    "preco": "R$ 68",
+    "emoji": "🐟",
+    "link_afiliado": "https://meli.la/1CcejUR",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB21622387",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_782758-MLA109051915832_032026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_627723-MLA109051363606_032026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_838799-MLA109051422182_032026-F.jpg"
+    ]
+  },
+  {
+    "codigo": "PET14",
+    "nome": "Tapete higiênico 50 unidades",
+    "descricao": "60x45 cm com gel absorvente",
+    "preco": "R$ 41",
+    "emoji": "🧻",
+    "link_afiliado": "https://meli.la/2RJyrNi",
+    "anuncio": "https://www.mercadolivre.com.br/p/MLB81771385",
+    "fotos_url": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_965486-MLA121146240917_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_873665-MLA119420689534_112026-F.jpg",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_879445-MLA119432462058_112026-F.jpg"
+    ]
+  }
 ]

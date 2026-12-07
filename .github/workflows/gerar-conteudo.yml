@@ -27,6 +27,8 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji ffmpeg
           pip install -q pillow
+      - name: Baixar fotos dos produtos
+        run: python scripts/baixar_fotos.py
       - name: Renderizar carrosséis
         run: python scripts/render.py
       - name: Gerar Reels
@@ -37,9 +39,9 @@ jobs:
         run: |
           git config user.name "bot-instagram"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
+          git add docs assets/produtos
           if ! git diff --cached --quiet; then
-            git commit -m "Atualiza imagens e páginas"
+            git commit -m "Atualiza fotos, imagens e páginas"
             git pull --rebase origin main
             git push
           fi

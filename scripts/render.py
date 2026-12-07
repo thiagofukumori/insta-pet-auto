@@ -120,7 +120,7 @@ def corpo_slide(s, produtos):
         return (f'<div class="cartao">{topo}'
                 f'<h2>{e(p["nome"])}</h2><p>{e(p["descricao"])}</p>'
                 f'<div class="preco">{e(p["preco"])}*</div><div class="codigo">CÓDIGO {e(p["codigo"])}</div></div>'
-                f'<p style="font-size:28px;opacity:.7">*faixa aproximada, confira o preço atual no link</p>')
+                f'<p style="font-size:28px;opacity:.7">*preço pode mudar, confira o valor atual no link</p>')
     if tipo == "cta":
         cods = "".join(f'<div class="codigo">{e(c)}</div>' for c in s["codigos"])
         return ('<div class="emoji">🔗</div><h1>Link na bio!</h1>'
