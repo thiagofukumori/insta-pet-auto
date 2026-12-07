@@ -1,0 +1,42 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # de hora em hora; publica posts cujo horário já passou
+  workflow_dispatch:
+    inputs:
+      teste:
+        description: "Só testar o token (não publica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escrita-repo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/publish.py ${{ inputs.teste && '--teste' || '' }}
+      - name: Salvar status da fila
+        if: always()
+        run: |
+          git config user.name "bot-instagram"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/posts.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza status da fila de posts"
+            git pull --rebase origin main
+            git push
+          fi

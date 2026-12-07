@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Achadinhos Pet</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FFF4E8;color:#2B1D14;line-height:1.4}
+main{max-width:560px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:26px;text-align:center}
+.sub{text-align:center;opacity:.75;margin:6px 0 20px}
+input{width:100%;padding:14px 16px;border-radius:14px;border:2px solid #E8590C33;font-size:17px;margin-bottom:18px}
+.item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:14px 16px;margin-bottom:12px;
+      text-decoration:none;color:inherit;box-shadow:0 1px 3px #0001}
+.item:active{transform:scale(.99)}
+.emoji{font-size:34px;width:44px;text-align:center}
+.info{flex:1}
+.nome{font-weight:700}
+.desc{font-size:14px;opacity:.7}
+.cod{font-size:13px;font-weight:800;color:#fff;background:#E8590C;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.aviso{font-size:13px;opacity:.65;text-align:center;margin-top:24px}
+</style></head><body><main>
+<h1>Achadinhos Pet 🐶🐱</h1><p class="sub">Digite o código que apareceu no post</p>
+<input id="busca" placeholder="Ex.: PET05 ou colete" autocomplete="off">
+<div id="lista"><p class="sub">Produtos chegando em breve 🐾</p></div>
+<p class="aviso">Links de afiliado do Mercado Livre: posso ganhar uma comissão, sem custo extra pra você.
+Preços e disponibilidade são do anúncio no Mercado Livre.</p>
+</main><script>
+const b=document.getElementById('busca');
+b.addEventListener('input',()=>{const q=b.value.trim().toLowerCase();
+document.querySelectorAll('.item').forEach(a=>a.style.display=a.dataset.busca.includes(q)?'':'none');});
+const h=decodeURIComponent(location.hash.slice(1));if(h){b.value=h;b.dispatchEvent(new Event('input'));}
+</script></body></html>

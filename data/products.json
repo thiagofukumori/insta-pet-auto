@@ -1,0 +1,16 @@
+[
+  {"codigo": "PET01", "nome": "Roupa de Natal para pet", "descricao": "Gorro, bandana ou pijama natalino", "preco": "R$ 20 a R$ 70", "emoji": "🎅", "link_afiliado": ""},
+  {"codigo": "PET02", "nome": "Calendário do advento pet", "descricao": "Kit presente com petiscos", "preco": "R$ 40 a R$ 120", "emoji": "🎁", "link_afiliado": ""},
+  {"codigo": "PET03", "nome": "Petisco cremoso para gatos", "descricao": "Sachê lambível em kit", "preco": "R$ 15 a R$ 60", "emoji": "🐱", "link_afiliado": ""},
+  {"codigo": "PET04", "nome": "Fonte bebedouro para gatos", "descricao": "Água corrente e filtrada", "preco": "R$ 60 a R$ 180", "emoji": "💧", "link_afiliado": ""},
+  {"codigo": "PET05", "nome": "Colete antiestresse", "descricao": "Ajuda a acalmar com fogos e trovões", "preco": "R$ 40 a R$ 150", "emoji": "🎆", "link_afiliado": ""},
+  {"codigo": "PET06", "nome": "Comedouro automático", "descricao": "Programável, ideal para viagens", "preco": "R$ 120 a R$ 350", "emoji": "⏰", "link_afiliado": ""},
+  {"codigo": "PET07", "nome": "Tapete gelado", "descricao": "Refresca sem energia elétrica", "preco": "R$ 40 a R$ 120", "emoji": "🧊", "link_afiliado": ""},
+  {"codigo": "PET08", "nome": "Cama nuvem / donut", "descricao": "Pelúcia macia que abraça o pet", "preco": "R$ 60 a R$ 200", "emoji": "☁️", "link_afiliado": ""},
+  {"codigo": "PET09", "nome": "Mochila de transporte", "descricao": "Para passeios e viagens", "preco": "R$ 60 a R$ 250", "emoji": "🎒", "link_afiliado": ""},
+  {"codigo": "PET10", "nome": "Arranhador / torre para gatos", "descricao": "Salva o sofá e gasta energia", "preco": "R$ 80 a R$ 400", "emoji": "🐾", "link_afiliado": ""},
+  {"codigo": "PET11", "nome": "Brinquedo interativo", "descricao": "Bola automática, comedouro lento ou tapete de lamber", "preco": "R$ 25 a R$ 120", "emoji": "🎾", "link_afiliado": ""},
+  {"codigo": "PET12", "nome": "Removedor de pelos", "descricao": "Luva, escova ou rolo tira-pelo", "preco": "R$ 20 a R$ 80", "emoji": "🧹", "link_afiliado": ""},
+  {"codigo": "PET13", "nome": "Suplemento ômega 3", "descricao": "Para pele e pelagem", "preco": "R$ 40 a R$ 150", "emoji": "🐟", "link_afiliado": ""},
+  {"codigo": "PET14", "nome": "Tapete higiênico", "descricao": "Lavável ou pacote grande", "preco": "R$ 30 a R$ 120", "emoji": "🧻", "link_afiliado": ""}
+]
