@@ -1,5 +1,33 @@
 [
   {
+    "id": "2026-12-09-dica",
+    "quando": "2026-12-09T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Árvore de Natal com pet em casa? 🎄",
+      "pontos": [
+        "Prenda bem a árvore pra não tombar",
+        "Evite enfeites de vidro nos galhos baixos",
+        "Esconda fios e pisca-pisca"
+      ],
+      "emoji": "🎄"
+    },
+    "legenda": "Árvore de Natal com pet em casa? 🎄\n\n1. Prenda bem a árvore pra não tombar\n2. Evite enfeites de vidro nos galhos baixos\n3. Esconda fios e pisca-pisca\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-09-reel-pet01",
     "quando": "2026-12-09T12:00:00-03:00",
     "formato": "reels",
@@ -86,6 +114,33 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-10-dica",
+    "quando": "2026-12-10T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "3 sinais de que seu cão está feliz 🐶",
+      "pontos": [
+        "Rabo solto, balançando na altura do corpo",
+        "Corpo relaxado e boca entreaberta",
+        "Te chama pra brincar"
+      ],
+      "emoji": "🐶"
+    },
+    "legenda": "3 sinais de que seu cão está feliz 🐶\n\n1. Rabo solto, balançando na altura do corpo\n2. Corpo relaxado e boca entreaberta\n3. Te chama pra brincar\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -181,6 +236,34 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-11-dica",
+    "quando": "2026-12-11T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Comida da ceia que faz mal pro pet ⚠️",
+      "pontos": [
+        "Uva e uva-passa",
+        "Chocolate e panetone",
+        "Cebola, alho e ossos cozidos"
+      ],
+      "emoji": "⚠️"
+    },
+    "legenda": "Comida da ceia que faz mal pro pet ⚠️\n\n1. Uva e uva-passa\n2. Chocolate e panetone\n3. Cebola, alho e ossos cozidos\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-11-reel-pet08",
     "quando": "2026-12-11T12:00:00-03:00",
     "formato": "reels",
@@ -266,6 +349,33 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-12-dica",
+    "quando": "2026-12-12T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Por que o gato traz 'presentes'? 🐭",
+      "pontos": [
+        "É instinto de caça",
+        "Ele está te ensinando a caçar",
+        "É sinal de confiança, não bronca"
+      ],
+      "emoji": "🐱"
+    },
+    "legenda": "Por que o gato traz 'presentes'? 🐭\n\n1. É instinto de caça\n2. Ele está te ensinando a caçar\n3. É sinal de confiança, não bronca\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -358,6 +468,37 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-13-dica",
+    "quando": "2026-12-13T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET08"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Presente pet que não é brinquedo 🎁",
+      "pontos": [
+        "Uma cama nova pro descanso",
+        "Uma tarde de passeio novo",
+        "Tempo de qualidade com você"
+      ],
+      "emoji": "🎁"
+    },
+    "legenda": "Presente pet que não é brinquedo 🎁\n\n1. Uma cama nova pro descanso\n2. Uma tarde de passeio novo\n3. Tempo de qualidade com você\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Cama nuvem 50 cm. Link na bio, código PET08.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-13-reel-pet03",
     "quando": "2026-12-13T12:00:00-03:00",
     "formato": "reels",
@@ -445,6 +586,33 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-14-dica",
+    "quando": "2026-12-14T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Seu gato pisca devagar pra você? 😻",
+      "pontos": [
+        "É o 'beijo de gato'",
+        "Mostra que ele se sente seguro",
+        "Pisque devagar de volta!"
+      ],
+      "emoji": "😻"
+    },
+    "legenda": "Seu gato pisca devagar pra você? 😻\n\n1. É o 'beijo de gato'\n2. Mostra que ele se sente seguro\n3. Pisque devagar de volta!\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-14-presentes-por-faixa-de-preco",
     "quando": "2026-12-14T19:00:00-03:00",
     "tema": "natal",
@@ -511,6 +679,33 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-15-dica",
+    "quando": "2026-12-15T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Quanto tempo de passeio seu cão precisa? 🦮",
+      "pontos": [
+        "Filhotes: passeios curtos e frequentes",
+        "Adultos ativos: 1h ou mais por dia",
+        "Idosos: ritmo leve, mas todo dia"
+      ],
+      "emoji": "🦮"
+    },
+    "legenda": "Quanto tempo de passeio seu cão precisa? 🦮\n\n1. Filhotes: passeios curtos e frequentes\n2. Adultos ativos: 1h ou mais por dia\n3. Idosos: ritmo leve, mas todo dia\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -605,6 +800,34 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-16-dica",
+    "quando": "2026-12-16T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pet e visitas no Natal 🏠",
+      "pontos": [
+        "Separe um cantinho calmo pra ele",
+        "Avise as visitas pra não dar comida",
+        "Mantenha os horários dele"
+      ],
+      "emoji": "🏠"
+    },
+    "legenda": "Pet e visitas no Natal 🏠\n\n1. Separe um cantinho calmo pra ele\n2. Avise as visitas pra não dar comida\n3. Mantenha os horários dele\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-16-foto-de-natal-com-pet",
     "quando": "2026-12-16T19:00:00-03:00",
     "tema": "natal",
@@ -667,6 +890,36 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-17-dica",
+    "quando": "2026-12-17T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET04"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Seu gato bebe pouca água? 💧",
+      "pontos": [
+        "Gatos preferem água corrente",
+        "Deixe potes longe da comida",
+        "Sachê úmido ajuda a hidratar"
+      ],
+      "emoji": "💧"
+    },
+    "legenda": "Seu gato bebe pouca água? 💧\n\n1. Gatos preferem água corrente\n2. Deixe potes longe da comida\n3. Sachê úmido ajuda a hidratar\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Fonte bebedouro com torneira. Link na bio, código PET04.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-17-presentes-para-gatos",
     "quando": "2026-12-17T19:00:00-03:00",
     "tema": "natal",
@@ -721,6 +974,33 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-18-dica",
+    "quando": "2026-12-18T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Por que o cachorro come grama? 🌱",
+      "pontos": [
+        "Pode ser só curiosidade ou tédio",
+        "Às vezes ajuda a digestão",
+        "Se for frequente, fale com o veterinário"
+      ],
+      "emoji": "🌱"
+    },
+    "legenda": "Por que o cachorro come grama? 🌱\n\n1. Pode ser só curiosidade ou tédio\n2. Às vezes ajuda a digestão\n3. Se for frequente, fale com o veterinário\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -788,6 +1068,64 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-19-dica",
+    "quando": "2026-12-19T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Embrulho de presente: cuidado! 🎀",
+      "pontos": [
+        "Fitas e barbantes podem ser engolidos",
+        "Saquinhos plásticos sufocam",
+        "Recolha tudo depois de abrir"
+      ],
+      "emoji": "🎀"
+    },
+    "legenda": "Embrulho de presente: cuidado! 🎀\n\n1. Fitas e barbantes podem ser engolidos\n2. Saquinhos plásticos sufocam\n3. Recolha tudo depois de abrir\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-20-dica",
+    "quando": "2026-12-20T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET11"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pet entediado faz bagunça 🧸",
+      "pontos": [
+        "Esconda petiscos pela casa",
+        "Troque os brinquedos de lugar",
+        "Use comedouro tipo quebra-cabeça"
+      ],
+      "emoji": "🧩"
+    },
+    "legenda": "Pet entediado faz bagunça 🧸\n\n1. Esconda petiscos pela casa\n2. Troque os brinquedos de lugar\n3. Use comedouro tipo quebra-cabeça\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Comedouro lento puzzle. Link na bio, código PET11.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-20-amigo-secreto-ate-50",
     "quando": "2026-12-20T19:00:00-03:00",
     "tema": "natal",
@@ -850,6 +1188,64 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-21-dica",
+    "quando": "2026-12-21T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Começou o verão! Cuidado com o asfalto ☀️",
+      "pontos": [
+        "Encoste a mão no chão por 5 segundos",
+        "Se queimar sua mão, queima a pata",
+        "Passeie cedo ou à noite"
+      ],
+      "emoji": "☀️"
+    },
+    "legenda": "Começou o verão! Cuidado com o asfalto ☀️\n\n1. Encoste a mão no chão por 5 segundos\n2. Se queimar sua mão, queima a pata\n3. Passeie cedo ou à noite\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-22-dica",
+    "quando": "2026-12-22T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET12"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Escovar o pet: quantas vezes? 🪮",
+      "pontos": [
+        "Pelo curto: 1 vez por semana",
+        "Pelo longo: quase todo dia",
+        "Na troca de pelo: capriche mais"
+      ],
+      "emoji": "🪮"
+    },
+    "legenda": "Escovar o pet: quantas vezes? 🪮\n\n1. Pelo curto: 1 vez por semana\n2. Pelo longo: quase todo dia\n3. Na troca de pelo: capriche mais\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Escova autolimpante. Link na bio, código PET12.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-22-ferias-sem-tedio",
     "quando": "2026-12-22T19:00:00-03:00",
     "tema": "natal",
@@ -902,6 +1298,34 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-23-dica",
+    "quando": "2026-12-23T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Plantas de Natal tóxicas pro pet 🌺",
+      "pontos": [
+        "Bico-de-papagaio irrita a boca",
+        "Visco e azevinho são tóxicos",
+        "Lírio é muito perigoso pra gatos"
+      ],
+      "emoji": "🌺"
+    },
+    "legenda": "Plantas de Natal tóxicas pro pet 🌺\n\n1. Bico-de-papagaio irrita a boca\n2. Visco e azevinho são tóxicos\n3. Lírio é muito perigoso pra gatos\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-23-ultima-chamada-natal",
     "quando": "2026-12-23T19:00:00-03:00",
     "tema": "natal",
@@ -948,6 +1372,93 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-24-dica",
+    "quando": "2026-12-24T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Feliz Natal de quatro patas! 🎅",
+      "pontos": [
+        "Mantenha a rotina do pet hoje",
+        "Nada de comida da ceia",
+        "Um carinho extra vale muito"
+      ],
+      "emoji": "🎅"
+    },
+    "legenda": "Feliz Natal de quatro patas! 🎅\n\n1. Mantenha a rotina do pet hoje\n2. Nada de comida da ceia\n3. Um carinho extra vale muito\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-25-dica",
+    "quando": "2026-12-25T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pós-Natal: o pet comeu algo errado? 🚨",
+      "pontos": [
+        "Não induza vômito por conta própria",
+        "Anote o que e quanto ele comeu",
+        "Ligue para o veterinário"
+      ],
+      "emoji": "🚨"
+    },
+    "legenda": "Pós-Natal: o pet comeu algo errado? 🚨\n\n1. Não induza vômito por conta própria\n2. Anote o que e quanto ele comeu\n3. Ligue para o veterinário\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#natalpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-26-dica",
+    "quando": "2026-12-26T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [
+      "PET05"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Fogos: comece a preparar hoje 🎆",
+      "pontos": [
+        "Deixe sons de fogos baixinhos tocando",
+        "Dê petisco enquanto ele ouve",
+        "Aumente o volume aos poucos"
+      ],
+      "emoji": "🎆"
+    },
+    "legenda": "Fogos: comece a preparar hoje 🎆\n\n1. Deixe sons de fogos baixinhos tocando\n2. Dê petisco enquanto ele ouve\n3. Aumente o volume aos poucos\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Colete antiestresse Calm Pet. Link na bio, código PET05.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi",
+      "#fogosepets"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -1043,6 +1554,34 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-27-dica",
+    "quando": "2026-12-27T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pet com medo: o que NÃO fazer 🚫",
+      "pontos": [
+        "Não brigue nem force a sair do esconderijo",
+        "Não deixe sozinho no quintal",
+        "Não dê remédio sem orientação"
+      ],
+      "emoji": "🚫"
+    },
+    "legenda": "Pet com medo: o que NÃO fazer 🚫\n\n1. Não brigue nem force a sair do esconderijo\n2. Não deixe sozinho no quintal\n3. Não dê remédio sem orientação\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#fogosepets"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-27-reel-pet06",
     "quando": "2026-12-27T12:00:00-03:00",
     "formato": "reels",
@@ -1132,6 +1671,34 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-28-dica",
+    "quando": "2026-12-28T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Identificação salva vidas 🏷️",
+      "pontos": [
+        "Coloque plaquinha com seu telefone",
+        "Atualize os dados do microchip",
+        "Tenha uma foto recente do pet"
+      ],
+      "emoji": "🏷️"
+    },
+    "legenda": "Identificação salva vidas 🏷️\n\n1. Coloque plaquinha com seu telefone\n2. Atualize os dados do microchip\n3. Tenha uma foto recente do pet\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#fogosepets"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-28-reel-pet09",
     "quando": "2026-12-28T12:00:00-03:00",
     "formato": "reels",
@@ -1216,6 +1783,37 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-29-dica",
+    "quando": "2026-12-29T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [
+      "PET09"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Viajar com o pet sem estresse 🚗",
+      "pontos": [
+        "Acostume ele com a caixa antes",
+        "Pare a cada 2 horas pra água",
+        "Leve ração e o cobertor dele"
+      ],
+      "emoji": "🚗"
+    },
+    "legenda": "Viajar com o pet sem estresse 🚗\n\n1. Acostume ele com a caixa antes\n2. Pare a cada 2 horas pra água\n3. Leve ração e o cobertor dele\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Mochila de transporte visão 360. Link na bio, código PET09.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi",
+      "#fogosepets"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-29-ambiente-seguro-fogos",
     "quando": "2026-12-29T19:00:00-03:00",
     "tema": "reveillon",
@@ -1270,6 +1868,34 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-30-dica",
+    "quando": "2026-12-30T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Na hora dos fogos 🕛",
+      "pontos": [
+        "Feche janelas e cortinas",
+        "Ligue TV ou música ambiente",
+        "Fique por perto e mantenha a calma"
+      ],
+      "emoji": "🕛"
+    },
+    "legenda": "Na hora dos fogos 🕛\n\n1. Feche janelas e cortinas\n2. Ligue TV ou música ambiente\n3. Fique por perto e mantenha a calma\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#fogosepets"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -1333,6 +1959,90 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-31-dica",
+    "quando": "2026-12-31T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "reveillon",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Feliz Ano Novo de quatro patas! 🥂",
+      "pontos": [
+        "Passeio longo à tarde",
+        "Portões bem fechados",
+        "Cantinho seguro pronto"
+      ],
+      "emoji": "🥂"
+    },
+    "legenda": "Feliz Ano Novo de quatro patas! 🥂\n\n1. Passeio longo à tarde\n2. Portões bem fechados\n3. Cantinho seguro pronto\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#fogosepets"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-01-dica",
+    "quando": "2027-01-01T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Sinais de calor demais no pet 🥵",
+      "pontos": [
+        "Respiração muito ofegante",
+        "Língua e gengiva muito vermelhas",
+        "Fraqueza ou vômito: veterinário já"
+      ],
+      "emoji": "🥵"
+    },
+    "legenda": "Sinais de calor demais no pet 🥵\n\n1. Respiração muito ofegante\n2. Língua e gengiva muito vermelhas\n3. Fraqueza ou vômito: veterinário já\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-02-dica",
+    "quando": "2027-01-02T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pet pode tomar sorvete? 🍦",
+      "pontos": [
+        "Sorvete comum não: açúcar e lactose",
+        "Faça picolé de água com petisco",
+        "Ou fruta segura congelada, sem caroço"
+      ],
+      "emoji": "🍦"
+    },
+    "legenda": "Pet pode tomar sorvete? 🍦\n\n1. Sorvete comum não: açúcar e lactose\n2. Faça picolé de água com petisco\n3. Ou fruta segura congelada, sem caroço\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#calorpet"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -1420,6 +2130,64 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-03-dica",
+    "quando": "2027-01-03T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [
+      "PET07"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Refrescar o pet em casa 🧊",
+      "pontos": [
+        "Tapete gelado no lugar preferido",
+        "Pano úmido nas patas e barriga",
+        "Água fresca em vários potes"
+      ],
+      "emoji": "🧊"
+    },
+    "legenda": "Refrescar o pet em casa 🧊\n\n1. Tapete gelado no lugar preferido\n2. Pano úmido nas patas e barriga\n3. Água fresca em vários potes\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Tapete gelado Wave Jambo. Link na bio, código PET07.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-04-dica",
+    "quando": "2027-01-04T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Curiosidade: o nariz do cão é único 👃",
+      "pontos": [
+        "As marcas do focinho são como digitais",
+        "Nenhum cão tem igual",
+        "O olfato é milhares de vezes melhor que o nosso"
+      ],
+      "emoji": "👃"
+    },
+    "legenda": "Curiosidade: o nariz do cão é único 👃\n\n1. As marcas do focinho são como digitais\n2. Nenhum cão tem igual\n3. O olfato é milhares de vezes melhor que o nosso\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -1514,6 +2282,61 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-05-dica",
+    "quando": "2027-01-05T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Praia com o cachorro? 🏖️",
+      "pontos": [
+        "Confira se a praia permite pets",
+        "Leve água doce e sombra",
+        "Lave as patas e o pelo depois"
+      ],
+      "emoji": "🏖️"
+    },
+    "legenda": "Praia com o cachorro? 🏖️\n\n1. Confira se a praia permite pets\n2. Leve água doce e sombra\n3. Lave as patas e o pelo depois\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-06-dica",
+    "quando": "2027-01-06T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Por que o gato amassa pãozinho? 🍞",
+      "pontos": [
+        "Vem do tempo de filhote mamando",
+        "Mostra conforto e relaxamento",
+        "Ele está marcando você com o cheiro dele"
+      ],
+      "emoji": "🍞"
+    },
+    "legenda": "Por que o gato amassa pãozinho? 🍞\n\n1. Vem do tempo de filhote mamando\n2. Mostra conforto e relaxamento\n3. Ele está marcando você com o cheiro dele\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-06-reel-pet12",
     "quando": "2027-01-06T12:00:00-03:00",
     "formato": "reels",
@@ -1593,6 +2416,64 @@
       "#gatos",
       "#gatosdoinstagram",
       "#catlovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-07-dica",
+    "quando": "2027-01-07T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "verao",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Tosa no verão: pode tudo? ✂️",
+      "pontos": [
+        "Raças de pelo duplo não devem ser raspadas",
+        "O pelo protege do sol",
+        "Peça a tosa certa pro groomer"
+      ],
+      "emoji": "✂️"
+    },
+    "legenda": "Tosa no verão: pode tudo? ✂️\n\n1. Raças de pelo duplo não devem ser raspadas\n2. O pelo protege do sol\n3. Peça a tosa certa pro groomer\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#calorpet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-08-dica",
+    "quando": "2027-01-08T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET13"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Pelo bonito começa na alimentação 🐟",
+      "pontos": [
+        "Ração de qualidade",
+        "Água à vontade",
+        "Suplemento só com indicação do veterinário"
+      ],
+      "emoji": "🐟"
+    },
+    "legenda": "Pelo bonito começa na alimentação 🐟\n\n1. Ração de qualidade\n2. Água à vontade\n3. Suplemento só com indicação do veterinário\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Ômega 3 Dog Organnact. Link na bio, código PET13.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
     ],
     "status": "agendado",
     "ig_media_id": null
@@ -1681,6 +2562,63 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-09-dica",
+    "quando": "2027-01-09T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Seu pet dorme muito? 😴",
+      "pontos": [
+        "Cães adultos dormem 12 a 14 horas",
+        "Gatos podem dormir até 16 horas",
+        "Mudança brusca? Fale com o veterinário"
+      ],
+      "emoji": "😴"
+    },
+    "legenda": "Seu pet dorme muito? 😴\n\n1. Cães adultos dormem 12 a 14 horas\n2. Gatos podem dormir até 16 horas\n3. Mudança brusca? Fale com o veterinário\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-10-dica",
+    "quando": "2027-01-10T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET14"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Ensinando o filhote a usar o tapete 🐕",
+      "pontos": [
+        "Leve ao tapete depois de comer e acordar",
+        "Elogie e dê petisco quando acertar",
+        "Não brigue pelos erros"
+      ],
+      "emoji": "🐕"
+    },
+    "legenda": "Ensinando o filhote a usar o tapete 🐕\n\n1. Leve ao tapete depois de comer e acordar\n2. Elogie e dê petisco quando acertar\n3. Não brigue pelos erros\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Tapete higiênico 50 unidades. Link na bio, código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2027-01-10-reel-pet14",
     "quando": "2027-01-10T12:00:00-03:00",
     "formato": "reels",
@@ -1762,6 +2700,63 @@
       "#cachorros",
       "#caesdoinstagram",
       "#doglovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-11-dica",
+    "quando": "2027-01-11T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET10"
+    ],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Gato arranhando tudo? 🛋️",
+      "pontos": [
+        "Arranhar é natural, não é birra",
+        "Coloque o arranhador perto do sofá",
+        "Use petisco ou catnip pra atrair"
+      ],
+      "emoji": "🐾"
+    },
+    "legenda": "Gato arranhando tudo? 🛋️\n\n1. Arranhar é natural, não é birra\n2. Coloque o arranhador perto do sofá\n3. Use petisco ou catnip pra atrair\n\nSalva e manda pra quem tem pet! 🐾\n\n🔗 Um achadinho que ajuda: Arranhador torre com casinha. Link na bio, código PET10.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels",
+      "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2027-01-12-dica",
+    "quando": "2027-01-12T09:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [],
+    "reel": {
+      "tipo": "dica",
+      "gancho": "Meta de 2027 com o seu pet 🎯",
+      "pontos": [
+        "Check-up anual no veterinário",
+        "Mais passeios e brincadeiras",
+        "Vacinas e vermífugo em dia"
+      ],
+      "emoji": "🎯"
+    },
+    "legenda": "Meta de 2027 com o seu pet 🎯\n\n1. Check-up anual no veterinário\n2. Mais passeios e brincadeiras\n3. Vacinas e vermífugo em dia\n\nSalva e manda pra quem tem pet! 🐾",
+    "hashtags": [
+      "#pets",
+      "#dicaspet",
+      "#cachorros",
+      "#gatos",
+      "#reels"
     ],
     "status": "agendado",
     "ig_media_id": null

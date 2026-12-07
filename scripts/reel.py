@@ -93,7 +93,57 @@ def juntar(cenas, saida):
            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(saida))
 
 
+def gerar_dica(post, cfg, produtos, chrome):
+    """Reel de dica: só texto e emoji; no final, produto relacionado (se houver) ou convite para seguir."""
+    t = render.TEMAS.get(post.get("tema"), render.TEMAS["geral"])
+    r = post["reel"]
+    tema = post.get("tema")
+    pasta = render.MIDIA / post["id"]
+    pasta.mkdir(parents=True, exist_ok=True)
+    codigo = post["produtos"][0] if post["produtos"] else None
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        cenas = []
+        abertura = tmp / "00.png"
+        screenshot(frame_html(t, cfg, f'<div class="emoji" style="font-size:280px">{e(r.get("emoji", "🐾"))}</div>'
+                                      f'<div class="barra"></div><h1 style="font-size:104px">{e(r["gancho"])}</h1>',
+                              tema), abertura, tmp, chrome)
+        cenas.append((abertura, 2.5))
+        for i, ponto in enumerate(r["pontos"], start=1):
+            png = tmp / f"{i:02d}.png"
+            screenshot(frame_html(t, cfg, f'<div class="emoji" style="font-size:220px;opacity:.9">{e(r.get("emoji", "🐾"))}</div>'
+                                          f'<div class="codigo" style="font-size:64px;padding:18px 44px">{i}</div>'
+                                          f'<div class="ponto" style="font-size:76px">{e(ponto)}</div>', tema),
+                       png, tmp, chrome)
+            cenas.append((png, 3.5))
+        final = tmp / "99.png"
+        if codigo:
+            p = produtos[codigo]
+            fotos = render.fotos_produto(codigo)
+            topo = (f'<img class="foto contain" style="height:700px" src="{fotos[0].as_uri()}">' if fotos
+                    else f'<div class="emoji">{e(p["emoji"])}</div>')
+            corpo = (f'<div class="sub">Um achadinho que ajuda:</div>{topo}<h2>{e(p["nome"])}</h2>'
+                     f'<div class="codigo" style="font-size:52px">LINK NA BIO · {e(codigo)}</div>'
+                     f'<p style="font-size:34px;opacity:.8">Link de afiliado #publi</p>')
+        else:
+            corpo = (f'<div class="emoji">🐾</div><h1>Curtiu a dica?</h1>'
+                     f'<p>Siga <b>{e(cfg["perfil"])}</b> e mande pra quem tem pet!</p>')
+        screenshot(frame_html(t, cfg, corpo, tema), final, tmp, chrome)
+        cenas.append((final, 3.5))
+        mp4s = []
+        for i, (origem, seg) in enumerate(cenas):
+            out = tmp / f"cena{i:02d}.mp4"
+            cena_estatica(origem, seg, out)
+            mp4s.append(out)
+        juntar(mp4s, pasta / "reel.mp4")
+        Image.open(abertura).convert("RGB").save(pasta / "capa.jpg", "JPEG", quality=90)
+    print(f"ok reel de dica {post['id']}")
+    return True
+
+
 def gerar(post, cfg, produtos, chrome):
+    if post["reel"].get("tipo") == "dica":
+        return gerar_dica(post, cfg, produtos, chrome)
     codigo = post["produtos"][0]
     p = produtos[codigo]
     fotos = render.fotos_produto(codigo)
@@ -159,10 +209,11 @@ def main():
             continue
         if args and "--todos" not in args and post["id"] not in args:
             continue
-        codigo = post["produtos"][0]
-        arquivos = render.fotos_produto(codigo) + render.videos_produto(codigo)
+        codigo = post["produtos"][0] if post["produtos"] else None
+        arquivos = (render.fotos_produto(codigo) + render.videos_produto(codigo)) if codigo else []
         assinatura = hashlib.sha256(json.dumps(
-            [post["reel"], post.get("tema"), cfg["perfil"], cfg["nome_marca"], produtos[codigo]["nome"],
+            [post["reel"], post.get("tema"), cfg["perfil"], cfg["nome_marca"],
+             produtos[codigo]["nome"] if codigo else "",
              render.assinatura_arquivos(arquivos), Path(__file__).read_text(encoding="utf-8")],
             sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         arq_hash = render.MIDIA / post["id"] / ".assinatura"

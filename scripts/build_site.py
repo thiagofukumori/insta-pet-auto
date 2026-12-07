@@ -73,7 +73,7 @@ def pagina_previa(cfg, produtos, posts):
                         f'src="media/{e(post["id"])}/reel.mp4"></video>')
             else:
                 imgs = (f'<p class="alerta">🎬 Reel sem foto/vídeo ainda: coloque arquivos em '
-                        f'assets/produtos/{e(post["produtos"][0])}/</p>')
+                        f'assets/produtos/{e(post["produtos"][0] if post["produtos"] else "")}/</p>')
         else:
             n = len(post["slides"])
             imgs = "".join(f'<img loading="lazy" src="media/{e(post["id"])}/{i}.jpg">' for i in range(1, n + 1))
@@ -81,7 +81,7 @@ def pagina_previa(cfg, produtos, posts):
         alerta = (f'<p class="alerta">⚠️ Falta link de afiliado: {", ".join(faltando)} (não será publicado)</p>'
                   if faltando and post["status"] == "agendado" else "")
         legenda = e(post["legenda"] + "\n\n" + " ".join(post["hashtags"]))
-        blocos.append(f"""<section><h2>{quando} · {'🎬 Reel' if post.get('formato') == 'reels' else '🖼️ Carrossel'} · {e(post['id'])} <span class="st {e(post['status'])}">{e(post['status'])}</span></h2>
+        blocos.append(f"""<section><h2>{quando} · {('💡 Reel de dica' if post.get('reel', {}).get('tipo') == 'dica' else '🎬 Reel') if post.get('formato') == 'reels' else '🖼️ Carrossel'} · {e(post['id'])} <span class="st {e(post['status'])}">{e(post['status'])}</span></h2>
 {alerta}<div class="imgs">{imgs}</div><pre>{legenda}</pre></section>""")
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
