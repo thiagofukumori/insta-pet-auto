@@ -11,7 +11,13 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_914720-MLB120370619535_102026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_795802-MLA118694835958_102026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_803669-MLB118694236784_102026-F.jpg"
-    ]
+    ],
+    "para": [
+      "cao",
+      "gato"
+    ],
+    "selo": "Natal",
+    "selo_ate": "2026-12-25"
   },
   {
     "codigo": "PET02",
@@ -25,7 +31,12 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_621935-MLB121917090635_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_968604-MLA121092515850_122026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_637628-MLB120160966704_112026-F.jpg"
-    ]
+    ],
+    "para": [
+      "cao"
+    ],
+    "selo": "Natal",
+    "selo_ate": "2026-12-25"
   },
   {
     "codigo": "PET03",
@@ -39,6 +50,9 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_932274-MLA117654277303_092026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_793713-MLA118027835531_092026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_958598-MLA107903913744_032026-F.jpg"
+    ],
+    "para": [
+      "gato"
     ]
   },
   {
@@ -53,7 +67,13 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_915734-MLA120627444804_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_693731-MLA120367461530_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_673928-MLA120627534568_112026-F.jpg"
-    ]
+    ],
+    "para": [
+      "cao",
+      "gato"
+    ],
+    "selo": "Verão",
+    "selo_ate": "2027-03-20"
   },
   {
     "codigo": "PET05",
@@ -67,7 +87,12 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_796934-MLB93705318887_092025-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_915039-MLB83420778682_042025-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_963142-MLB83420778688_042025-F.jpg"
-    ]
+    ],
+    "para": [
+      "cao"
+    ],
+    "selo": "Réveillon: fogos",
+    "selo_ate": "2027-01-01"
   },
   {
     "codigo": "PET06",
@@ -81,6 +106,10 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_915860-MLA114029791269_072026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_905979-MLA121561304441_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_869336-MLA113458501801_062026-F.jpg"
+    ],
+    "para": [
+      "cao",
+      "gato"
     ]
   },
   {
@@ -95,7 +124,13 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_694220-MLA117750088901_092026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_662859-MLA104336877066_012026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_884396-MLA82625817715_022025-F.jpg"
-    ]
+    ],
+    "para": [
+      "cao",
+      "gato"
+    ],
+    "selo": "Verão",
+    "selo_ate": "2027-03-20"
   },
   {
     "codigo": "PET08",
@@ -109,6 +144,10 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_737397-MLA109543282290_042026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_853685-MLA120653074580_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_845361-MLA109543341996_042026-F.jpg"
+    ],
+    "para": [
+      "cao",
+      "gato"
     ]
   },
   {
@@ -123,6 +162,10 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_648724-MLB118566742333_102026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_899822-MLA118626280974_102026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_707925-MLB108254120473_032026-F.jpg"
+    ],
+    "para": [
+      "cao",
+      "gato"
     ]
   },
   {
@@ -137,6 +180,9 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_802706-MLA96123117571_102025-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_923511-MLA121532761405_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_658086-MLA88118992409_072025-F.jpg"
+    ],
+    "para": [
+      "gato"
     ]
   },
   {
@@ -151,6 +197,10 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_646307-MLB118721443991_102026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_618427-MLB54455724625_032023-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_930040-MLB54457892366_032023-F.jpg"
+    ],
+    "para": [
+      "cao",
+      "gato"
     ]
   },
   {
@@ -165,6 +215,10 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_749650-MLA115385879620_082026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_762692-MLA122978806901_122026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_815696-MLA116804168501_082026-F.jpg"
+    ],
+    "para": [
+      "cao",
+      "gato"
     ]
   },
   {
@@ -179,6 +233,9 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_782758-MLA109051915832_032026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_627723-MLA109051363606_032026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_838799-MLA109051422182_032026-F.jpg"
+    ],
+    "para": [
+      "cao"
     ]
   },
   {
@@ -193,6 +250,9 @@
       "https://http2.mlstatic.com/D_NQ_NP_2X_965486-MLA121146240917_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_873665-MLA119420689534_112026-F.jpg",
       "https://http2.mlstatic.com/D_NQ_NP_2X_879445-MLA119432462058_112026-F.jpg"
+    ],
+    "para": [
+      "cao"
     ]
   }
 ]
