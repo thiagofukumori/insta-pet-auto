@@ -1020,6 +1020,33 @@
     "ig_media_id": null
   },
   {
+    "id": "2027-01-10-reel-pet14",
+    "quando": "2026-12-18T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "geral",
+    "produtos": [
+      "PET14"
+    ],
+    "reel": {
+      "gancho": "Ensinando o filhote onde fazer xixi 🐶",
+      "pontos": [
+        "50 tapetes de 60x45 cm",
+        "Gel absorvente",
+        "Casa mais limpa"
+      ]
+    },
+    "legenda": "Ensinando o filhote onde fazer xixi 🐶\n\nTapete higiênico Biosec com 50 unidades de 60x45 cm: gel absorvente que segura o xixi e deixa a casa mais limpa. É o mais vendido de pets no Mercado Livre agora.\n\n🔗 Link na bio, procure o código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#achadinhospet",
+      "#publi",
+      "#cachorros",
+      "#filhote",
+      "#pets"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-18-ainda-da-tempo",
     "quando": "2026-12-18T19:00:00-03:00",
     "tema": "natal",
@@ -2495,33 +2522,6 @@
       "#dicaspet",
       "#cachorros",
       "#gatos",
-      "#pets"
-    ],
-    "status": "agendado",
-    "ig_media_id": null
-  },
-  {
-    "id": "2027-01-10-reel-pet14",
-    "quando": "2027-01-10T12:00:00-03:00",
-    "formato": "reels",
-    "tema": "verao",
-    "produtos": [
-      "PET14"
-    ],
-    "reel": {
-      "gancho": "Achadinho pra quem tem filhote 🧻",
-      "pontos": [
-        "Pacote grande rende mais",
-        "Opção lavável",
-        "Casa mais limpa"
-      ]
-    },
-    "legenda": "Achadinho pra quem tem filhote 🧻\n\nTapete higiênico: pacote grande rende mais, opção lavável, casa mais limpa.\n\n🔗 Link na bio, procure o código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
-    "hashtags": [
-      "#achadinhospet",
-      "#publi",
-      "#cachorros",
-      "#filhote",
       "#pets"
     ],
     "status": "agendado",

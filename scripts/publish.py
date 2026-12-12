@@ -70,6 +70,13 @@ def esperar_container(cid, token, limite=300):
     raise ErroAPI(f"container {cid} não ficou pronto em {limite}s")
 
 
+def usa_video_ia(post):
+    """Reel de produto cujo vídeo de uso foi gerado por IA (assets/produtos/<COD>/ia-*.mp4)."""
+    if post.get("reel", {}).get("tipo") == "dica" or not post.get("produtos"):
+        return False
+    return any((RAIZ / "assets/produtos" / post["produtos"][0]).glob("ia-*.mp4"))
+
+
 def publicar_reel(post, cfg, token, ig_id):
     base = cfg["site_url"].rstrip("/") + f"/media/{post['id']}"
     video, capa = f"{base}/reel.mp4", f"{base}/capa.jpg"
@@ -77,6 +84,8 @@ def publicar_reel(post, cfg, token, ig_id):
         print(f"vídeo do Reel ainda não está no ar ({video}); tento de novo na próxima execução")
         return None
     legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"][:MAX_HASHTAGS])
+    if usa_video_ia(post):
+        legenda = "🤖 Vídeo criado com IA a partir das fotos reais do produto.\n\n" + legenda
     cid = chamar("POST", f"{ig_id}/media", token, media_type="REELS", video_url=video,
                  cover_url=capa, caption=legenda, share_to_feed="true")["id"]
     esperar_container(cid, token, limite=900)
