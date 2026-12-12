@@ -23,6 +23,7 @@ DADOS = RAIZ / "data"
 VERSAO = os.environ.get("IG_API_VERSION", "v24.0")
 BASE = f"https://graph.instagram.com/{VERSAO}"  # trocado para graph.facebook.com se o token for do login do Facebook
 JANELA_ATRASO = timedelta(hours=24)
+MAX_HASHTAGS = 5  # limite do Instagram desde dez/2025
 
 
 class ErroAPI(Exception):
@@ -75,7 +76,7 @@ def publicar_reel(post, cfg, token, ig_id):
     if not (url_ok(video) and url_ok(capa)):
         print(f"vídeo do Reel ainda não está no ar ({video}); tento de novo na próxima execução")
         return None
-    legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"])
+    legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"][:MAX_HASHTAGS])
     cid = chamar("POST", f"{ig_id}/media", token, media_type="REELS", video_url=video,
                  cover_url=capa, caption=legenda, share_to_feed="true")["id"]
     esperar_container(cid, token, limite=900)
@@ -91,7 +92,7 @@ def publicar(post, cfg, token, ig_id):
     if faltando:
         print(f"imagens ainda não estão no ar ({faltando[0]}); tento de novo na próxima execução")
         return None
-    legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"])
+    legenda = post["legenda"] + "\n\n" + " ".join(post["hashtags"][:MAX_HASHTAGS])
     if len(urls) == 1:
         cid = chamar("POST", f"{ig_id}/media", token, image_url=urls[0], caption=legenda)["id"]
     else:
