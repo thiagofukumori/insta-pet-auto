@@ -19,6 +19,7 @@ jobs:
           if [ -z "$IG_TOKEN" ] || [ -z "$GH_TOKEN" ]; then
             echo "::error::Configure os secrets IG_TOKEN e GH_PAT (veja o README)"; exit 1
           fi
+          case "$IG_TOKEN" in EAA*) echo "Token do login unificado (EAA): a validade aparece na configuração do app na Meta; não é renovado por aqui."; exit 0;; esac
           resp=$(curl -sS -G "https://graph.instagram.com/refresh_access_token" \
             --data-urlencode "grant_type=ig_refresh_token" \
             --data-urlencode "access_token=$IG_TOKEN")

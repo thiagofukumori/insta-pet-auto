@@ -116,16 +116,35 @@ def main():
 
     global BASE
     if token.startswith("EAA"):
-        # Token do login do Facebook: a conta do Instagram vem da página do Facebook ligada a ela
-        BASE = f"https://graph.facebook.com/{VERSAO}"
-        paginas = chamar("GET", "me/accounts", token,
-                         fields="name,instagram_business_account{id,username}").get("data", [])
-        contas = [p["instagram_business_account"] for p in paginas if p.get("instagram_business_account")]
-        if not contas:
-            nomes = ", ".join(p.get("name", "?") for p in paginas) or "nenhuma"
-            raise SystemExit(f"Token do Facebook sem conta do Instagram ligada. Páginas visíveis: {nomes}")
-        ig_id = contas[0]["id"]
-        print(f"conta: @{contas[0].get('username')} (login do Facebook)")
+        # Token do login unificado / Facebook: usa graph.facebook.com (versão padrão do app)
+        BASE = "https://graph.facebook.com"
+        ig_id, nome = None, None
+        tentativas = []
+        try:
+            contas = chamar("GET", "me/assigned_instagram_accounts", token, fields="id,username").get("data", [])
+            if contas:
+                ig_id, nome = contas[0]["id"], contas[0].get("username")
+        except ErroAPI as err:
+            tentativas.append(f"assigned_instagram_accounts: {err}")
+        if not ig_id:
+            try:
+                paginas = chamar("GET", "me/accounts", token,
+                                 fields="name,instagram_business_account{id,username}").get("data", [])
+                contas = [p["instagram_business_account"] for p in paginas if p.get("instagram_business_account")]
+                if contas:
+                    ig_id, nome = contas[0]["id"], contas[0].get("username")
+            except ErroAPI as err:
+                tentativas.append(f"accounts: {err}")
+        if not ig_id and cfg.get("ig_user_id"):
+            ig_id = cfg["ig_user_id"]
+            try:
+                nome = chamar("GET", ig_id, token, fields="username").get("username")
+            except ErroAPI as err:
+                tentativas.append(f"{ig_id}: {err}")
+                ig_id = None
+        if not ig_id:
+            raise SystemExit("Não achei a conta do Instagram com este token.\n" + "\n".join(tentativas))
+        print(f"conta: @{nome} ({ig_id}, login unificado)")
     else:
         conta = chamar("GET", "me", token, fields="user_id,username")
         ig_id = conta["user_id"]
