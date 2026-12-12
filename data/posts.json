@@ -466,8 +466,10 @@
       "#filhote",
       "#pets"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18003434330822959",
+    "publicado_em": "2026-12-12T22:32:08+00:00",
+    "story_id": "17961803436336058"
   },
   {
     "id": "2026-12-13-dica",
