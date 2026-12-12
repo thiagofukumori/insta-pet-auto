@@ -46,12 +46,15 @@ def chamar(metodo, caminho, token, **params):
 
 
 def url_ok(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (insta-pet-auto)", "Range": "bytes=0-0"})
     try:
-        req = urllib.request.Request(url, method="HEAD")
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status == 200
-    except Exception:
-        return False
+            return r.status in (200, 206)
+    except urllib.error.HTTPError as err:
+        print(f"verificação {url}: HTTP {err.code}")
+    except Exception as err:
+        print(f"verificação {url}: {err}")
+    return False
 
 
 def esperar_container(cid, token, limite=300):
