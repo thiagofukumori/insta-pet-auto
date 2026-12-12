@@ -145,7 +145,7 @@ def main():
         ],
         "response_format": {"type": "video", "aspect_ratio": "9:16", "resolution": "1080p", "delivery": "uri"},
         "background": False,
-        "store": False,
+        "store": True,  # obrigatório com delivery=uri
         "stream": False,
     }
     resp = json.loads(chamar(f"{API}/interactions", corpo))
