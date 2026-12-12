@@ -13,9 +13,11 @@ Publica carrosséis de produtos pet (afiliado Mercado Livre) no Instagram de for
 | Página "link na bio" (busca por código) | `docs/index.html` → `site_url` |
 | Prévia de todos os posts para revisão | `site_url/previa.html` |
 
+O site (página da bio, prévia e mídias da pasta `docs/`) é publicado pelo Cloudflare Pages em https://achadinhos4patas.pages.dev a cada push (configuração em `wrangler.toml`).
+
 Workflows:
 
-- **Gerar imagens e site**: roda quando `data/` muda. Renderiza os carrosséis, atualiza as páginas e publica o GitHub Pages.
+- **Gerar imagens e site**: roda quando `data/` muda. Renderiza os carrosséis, atualiza as páginas e salva no repositório.
 - **Publicar no Instagram**: roda de hora em hora. Publica no máximo 1 post vencido por vez. Só publica se todos os produtos do post tiverem `link_afiliado` e as imagens já estiverem no ar. Post com mais de 24h de atraso vira `atrasado` e não sai.
 - **Renovar token do Instagram**: toda segunda renova o token (que vale 60 dias).
 
