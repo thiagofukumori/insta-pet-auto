@@ -21,7 +21,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
 VERSAO = os.environ.get("IG_API_VERSION", "v24.0")
-BASE = f"https://graph.instagram.com/{VERSAO}"
+BASE = f"https://graph.instagram.com/{VERSAO}"  # trocado para graph.facebook.com se o token for do login do Facebook
 JANELA_ATRASO = timedelta(hours=24)
 
 
@@ -114,9 +114,22 @@ def main():
         print("IG_TOKEN não configurado: nada será publicado (modo seguro).")
         return 0
 
-    conta = chamar("GET", "me", token, fields="user_id,username")
-    ig_id = conta["user_id"]
-    print(f"conta: @{conta['username']}")
+    global BASE
+    if token.startswith("EAA"):
+        # Token do login do Facebook: a conta do Instagram vem da página do Facebook ligada a ela
+        BASE = f"https://graph.facebook.com/{VERSAO}"
+        paginas = chamar("GET", "me/accounts", token,
+                         fields="name,instagram_business_account{id,username}").get("data", [])
+        contas = [p["instagram_business_account"] for p in paginas if p.get("instagram_business_account")]
+        if not contas:
+            nomes = ", ".join(p.get("name", "?") for p in paginas) or "nenhuma"
+            raise SystemExit(f"Token do Facebook sem conta do Instagram ligada. Páginas visíveis: {nomes}")
+        ig_id = contas[0]["id"]
+        print(f"conta: @{contas[0].get('username')} (login do Facebook)")
+    else:
+        conta = chamar("GET", "me", token, fields="user_id,username")
+        ig_id = conta["user_id"]
+        print(f"conta: @{conta['username']} (login do Instagram)")
 
     if "--teste" in sys.argv:
         lim = chamar("GET", f"{ig_id}/content_publishing_limit", token, fields="quota_usage,config")
