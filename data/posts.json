@@ -24,38 +24,9 @@
       "#reels",
       "#natalpet"
     ],
-    "status": "agendado",
-    "ig_media_id": null
-  },
-  {
-    "id": "2026-12-09-reel-pet01",
-    "quando": "2026-12-09T12:00:00-03:00",
-    "formato": "reels",
-    "tema": "natal",
-    "produtos": [
-      "PET01"
-    ],
-    "reel": {
-      "gancho": "Look de Natal pro seu pet 🎅",
-      "pontos": [
-        "Gorro, bandana ou pijama",
-        "Tecido leve pro calor",
-        "Foto de Natal garantida"
-      ]
-    },
-    "legenda": "Look de Natal pro seu pet 🎅\n\nRoupa de Natal para pet: gorro, bandana ou pijama, tecido leve pro calor, foto de Natal garantida.\n\n🔗 Link na bio, procure o código PET01.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
-    "hashtags": [
-      "#pets",
-      "#achadinhospet",
-      "#mercadolivre",
-      "#publi",
-      "#reels",
-      "#natalpet",
-      "#cachorros",
-      "#gatos"
-    ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-09-looks-de-natal",
@@ -115,8 +86,9 @@
       "#gatosdoinstagram",
       "#catlovers"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-10-dica",
@@ -142,37 +114,9 @@
       "#gatos",
       "#reels"
     ],
-    "status": "agendado",
-    "ig_media_id": null
-  },
-  {
-    "id": "2026-12-10-reel-pet02",
-    "quando": "2026-12-10T12:00:00-03:00",
-    "formato": "reels",
-    "tema": "natal",
-    "produtos": [
-      "PET02"
-    ],
-    "reel": {
-      "gancho": "Presente de Natal pro seu cão 🎁",
-      "pontos": [
-        "Biscoitos e petiscos gourmet",
-        "Já vem pronta pra presentear",
-        "Ótima pro amigo secreto"
-      ]
-    },
-    "legenda": "Presente de Natal pro seu cão 🎁\n\nCesta de Natal para cachorro: biscoitos e petiscos gourmet, já vem pronta pra presentear.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
-    "hashtags": [
-      "#pets",
-      "#achadinhospet",
-      "#mercadolivre",
-      "#publi",
-      "#reels",
-      "#natalpet",
-      "#presentepet"
-    ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-10-calendario-do-advento",
@@ -232,8 +176,9 @@
       "#gatosdoinstagram",
       "#catlovers"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-11-dica",
@@ -260,37 +205,9 @@
       "#reels",
       "#natalpet"
     ],
-    "status": "agendado",
-    "ig_media_id": null
-  },
-  {
-    "id": "2026-12-11-reel-pet08",
-    "quando": "2026-12-11T12:00:00-03:00",
-    "formato": "reels",
-    "tema": "natal",
-    "produtos": [
-      "PET08"
-    ],
-    "reel": {
-      "gancho": "Olha ele afundando na cama ☁️",
-      "pontos": [
-        "Borda alta que abraça",
-        "Pelúcia macia",
-        "Presente que ele usa todo dia"
-      ]
-    },
-    "legenda": "Olha ele afundando na cama ☁️\n\nCama nuvem / donut: borda alta que abraça, pelúcia macia, presente que ele usa todo dia.\n\n🔗 Link na bio, procure o código PET08.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
-    "hashtags": [
-      "#pets",
-      "#achadinhospet",
-      "#mercadolivre",
-      "#publi",
-      "#reels",
-      "#natalpet",
-      "#caminhapet"
-    ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-11-cama-nuvem",
@@ -350,8 +267,9 @@
       "#gatosdoinstagram",
       "#catlovers"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "pausado",
+    "ig_media_id": null,
+    "erro": "horário passou antes do token ser configurado"
   },
   {
     "id": "2026-12-12-dica",
@@ -613,6 +531,36 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-09-reel-pet01",
+    "quando": "2026-12-14T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET01"
+    ],
+    "reel": {
+      "gancho": "Look de Natal pro seu pet 🎅",
+      "pontos": [
+        "Gorro, bandana ou pijama",
+        "Tecido leve pro calor",
+        "Foto de Natal garantida"
+      ]
+    },
+    "legenda": "Look de Natal pro seu pet 🎅\n\nRoupa de Natal para pet: gorro, bandana ou pijama, tecido leve pro calor, foto de Natal garantida.\n\n🔗 Link na bio, procure o código PET01.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#cachorros",
+      "#gatos"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-14-presentes-por-faixa-de-preco",
     "quando": "2026-12-14T19:00:00-03:00",
     "tema": "natal",
@@ -828,6 +776,35 @@
     "ig_media_id": null
   },
   {
+    "id": "2026-12-10-reel-pet02",
+    "quando": "2026-12-16T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET02"
+    ],
+    "reel": {
+      "gancho": "Presente de Natal pro seu cão 🎁",
+      "pontos": [
+        "Biscoitos e petiscos gourmet",
+        "Já vem pronta pra presentear",
+        "Ótima pro amigo secreto"
+      ]
+    },
+    "legenda": "Presente de Natal pro seu cão 🎁\n\nCesta de Natal para cachorro: biscoitos e petiscos gourmet, já vem pronta pra presentear.\n\n🔗 Link na bio, procure o código PET02.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#presentepet"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-16-foto-de-natal-com-pet",
     "quando": "2026-12-16T19:00:00-03:00",
     "tema": "natal",
@@ -915,6 +892,35 @@
       "#gatos",
       "#reels",
       "#publi"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
+    "id": "2026-12-11-reel-pet08",
+    "quando": "2026-12-17T12:00:00-03:00",
+    "formato": "reels",
+    "tema": "natal",
+    "produtos": [
+      "PET08"
+    ],
+    "reel": {
+      "gancho": "Olha ele afundando na cama ☁️",
+      "pontos": [
+        "Borda alta que abraça",
+        "Pelúcia macia",
+        "Presente que ele usa todo dia"
+      ]
+    },
+    "legenda": "Olha ele afundando na cama ☁️\n\nCama nuvem / donut: borda alta que abraça, pelúcia macia, presente que ele usa todo dia.\n\n🔗 Link na bio, procure o código PET08.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#reels",
+      "#natalpet",
+      "#caminhapet"
     ],
     "status": "agendado",
     "ig_media_id": null
