@@ -83,6 +83,20 @@ def publicar_reel(post, cfg, token, ig_id):
     return chamar("POST", f"{ig_id}/media_publish", token, creation_id=cid)["id"]
 
 
+def publicar_story(post, cfg, token, ig_id):
+    """Story logo após o post: Reel vai como vídeo; carrossel vai com a imagem story.jpg."""
+    base = cfg["site_url"].rstrip("/") + f"/media/{post['id']}"
+    if post.get("formato") == "reels":
+        params = {"video_url": f"{base}/reel.mp4"}
+    else:
+        params = {"image_url": f"{base}/story.jpg"}
+    if not url_ok(next(iter(params.values()))):
+        raise ErroAPI("mídia do story não está no ar")
+    cid = chamar("POST", f"{ig_id}/media", token, media_type="STORIES", **params)["id"]
+    esperar_container(cid, token, limite=600)
+    return chamar("POST", f"{ig_id}/media_publish", token, creation_id=cid)["id"]
+
+
 def publicar(post, cfg, token, ig_id):
     if post.get("formato") == "reels":
         return publicar_reel(post, cfg, token, ig_id)
@@ -198,6 +212,13 @@ def main():
             post.pop("erro", None)
             mudou = True
             print(f"{post['id']}: publicado ({media_id})")
+            if cfg.get("stories", True):
+                try:
+                    post["story_id"] = publicar_story(post, cfg, token, ig_id)
+                    print(f"{post['id']}: story publicado ({post['story_id']})")
+                except ErroAPI as err:  # o post já saiu; o story é bônus
+                    post["story_erro"] = str(err)[:300]
+                    print(f"{post['id']}: story falhou: {err}")
         break  # no máximo 1 post por execução
 
     if mudou:

@@ -19,6 +19,7 @@ Workflows:
 
 - **Gerar imagens e site**: roda quando `data/` muda. Renderiza os carrosséis, atualiza as páginas e salva no repositório.
 - **Publicar no Instagram**: roda de hora em hora. Publica no máximo 1 post vencido por vez. Só publica se todos os produtos do post tiverem `link_afiliado` e as imagens já estiverem no ar. Post com mais de 24h de atraso vira `atrasado` e não sai.
+- **Stories**: logo depois de cada post sai um Story. Reel vai como vídeo; carrossel vai com `story.jpg` (capa + código do produto). Desligue com `"stories": false` em `data/config.json`. A API não permite adesivo de link.
 - **Renovar token do Instagram**: toda segunda renova o token (que vale 60 dias).
 
 Sem o secret `IG_TOKEN`, nada é publicado (modo seguro).

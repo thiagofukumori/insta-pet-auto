@@ -155,11 +155,41 @@ def renderizar(post, cfg, produtos, chrome):
                             f"--screenshot={arq_png}", arq_html.as_uri()],
                            check=True, capture_output=True, timeout=120)
             Image.open(arq_png).convert("RGB").crop((0, 0, W, H)).save(pasta / f"{i}.jpg", "JPEG", quality=90)
+        story(post, cfg, pasta, Path(tmp), chrome)
     # remove sobras se o post encolheu
     for extra in pasta.glob("*.jpg"):
         if extra.stem.isdigit() and int(extra.stem) > total:
             extra.unlink()
     print(f"ok {post['id']} ({total} slides)")
+
+
+def story(post, cfg, pasta, tmp, chrome):
+    """Story 1080x1920 com a capa do carrossel e o convite para ver o post / link na bio."""
+    t = TEMAS.get(post.get("tema"), TEMAS["geral"])
+    cods = "".join(f'<span class="cod">{e(c)}</span>' for c in post["produtos"])
+    rodape = (f'<div class="t2">Link na bio · código</div><div class="cods">{cods}</div>' if post["produtos"]
+              else '<div class="t2">Veja o post completo no perfil</div>')
+    html_txt = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face {{ font-family: Inter; src: url('file://{FONTES}/Inter-ExtraBold.otf'); font-weight: 800; }}
+@font-face {{ font-family: Inter; src: url('file://{FONTES}/Inter-SemiBold.otf'); font-weight: 600; }}
+html,body{{margin:0;width:1080px;height:1920px;overflow:hidden}}
+body{{background:{t['fundo']};color:{t['texto']};font-family:Inter,'Noto Color Emoji',sans-serif;display:flex;flex-direction:column;
+align-items:center;justify-content:center;gap:44px}}
+.t1{{font-size:72px;font-weight:800;color:{t['destaque']}}}
+img{{width:900px;border-radius:40px;box-shadow:0 20px 60px rgba(0,0,0,.25)}}
+.t2{{font-size:52px;font-weight:600}}
+.cods{{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;max-width:960px}}
+.cod{{background:{t['destaque']};color:{t['fundo']};font-weight:800;font-size:48px;padding:14px 32px;border-radius:999px}}
+.perfil{{font-size:40px;font-weight:600;opacity:.8}}
+</style></head><body><div class="t1">NOVO POST 🐾</div><img src="{(pasta / '1.jpg').as_uri()}">
+{rodape}<div class="perfil">{e(cfg['perfil'])}</div></body></html>"""
+    arq_html, arq_png = tmp / "story.html", tmp / "story.png"
+    arq_html.write_text(html_txt, encoding="utf-8")
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    "--allow-file-access-from-files", "--window-size=1080,1920", "--force-device-scale-factor=1",
+                    "--virtual-time-budget=3000", f"--screenshot={arq_png}", arq_html.as_uri()],
+                   check=True, capture_output=True, timeout=120)
+    Image.open(arq_png).convert("RGB").crop((0, 0, 1080, 1920)).save(pasta / "story.jpg", "JPEG", quality=90)
 
 
 def main():
