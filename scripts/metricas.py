@@ -19,6 +19,9 @@ M_REEL = ["views", "reach", "likes", "comments", "shares", "saved", "total_inter
 M_FEED = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions"]
 
 
+INSIGHTS_OK = [True]
+
+
 def insights(mid, token, metricas):
     # Se alguma métrica não for aceita, tenta de novo sem ela.
     restantes = list(metricas)
@@ -28,6 +31,10 @@ def insights(mid, token, metricas):
             return {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value"))
                     for d in r.get("data", [])}
         except publish.ErroAPI as err:
+            if "(#10)" in str(err):
+                print("  sem permissão de insights no token (instagram_manage_insights); usando só curtidas/comentários")
+                INSIGHTS_OK[0] = False
+                return {}
             ruim = next((m for m in restantes if m in str(err)), None)
             if not ruim:
                 print(f"  {mid}: {err}")
@@ -60,11 +67,13 @@ def main():
         if p.get("status") != "publicado" or not mid:
             continue
         reel = p.get("formato") == "reels"
-        info = publish.chamar("GET", mid, token, fields="timestamp,permalink")
+        info = publish.chamar("GET", mid, token, fields="timestamp,permalink,like_count,comments_count")
         publicado = datetime.strptime(info["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
         horas = round((agora - publicado).total_seconds() / 3600, 1)
-        m = insights(mid, token, M_REEL if reel else M_FEED)
-        tipo = ("reel-ia" if publish.usa_video_ia(p) else
+        m = insights(mid, token, M_REEL if reel else M_FEED) if INSIGHTS_OK[0] else {}
+        if not m:
+            m = {"likes": info.get("like_count"), "comments": info.get("comments_count")}
+        tipo = ("reel-ia" if reel and publish.usa_video_ia(p) else
                 "reel-dica" if p.get("reel", {}).get("tipo") == "dica" else
                 "reel-slideshow" if reel else "carrossel")
         reg = dados["posts"].setdefault(p["id"], {"tipo": tipo, "permalink": info.get("permalink"),
