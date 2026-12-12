@@ -3,6 +3,7 @@
 - docs/previa.html  -> prévia da fila de posts (imagens + legenda) para revisão
 """
 import html
+from urllib.parse import quote
 import json
 from datetime import datetime
 from pathlib import Path
@@ -45,6 +46,11 @@ input{width:100%;padding:14px 16px;border-radius:14px;border:2px solid #E8590C33
 .preco small{font-weight:400;opacity:.65;font-size:12px}
 .ver{font-size:13px;font-weight:700;color:#E8590C;margin-top:2px}
 .cod{font-size:12px;font-weight:800;color:#fff;background:#E8590C;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.chips{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.chip{border:2px solid #E8590C33;background:#fff;border-radius:999px;padding:7px 14px;font-size:15px;font-weight:600;cursor:pointer;color:inherit}
+.chip.on{background:#E8590C;color:#fff;border-color:#E8590C}
+.selo-prod{display:inline-block;font-size:11.5px;font-weight:700;background:#FFE3CC;color:#B33F00;border-radius:6px;padding:2px 7px;margin-bottom:3px}
+.btn.zap{background:#1FA855}
 .vazio{text-align:center;opacity:.7;display:none}
 .caixa{background:#fff;border-radius:18px;padding:16px;box-shadow:0 1px 3px #0001}
 .caixa p+p{margin-top:8px}
@@ -149,10 +155,13 @@ def pagina_bio(cfg, produtos, foto_perfil=None, miniaturas=None):
         visual = (f'<img class="foto" src="{e(mini)}" alt="{e(p["nome"])}" loading="lazy" width="84" height="84">'
                   if mini else f'<div class="emoji" aria-hidden="true">{e(p["emoji"])}</div>')
         preco = (f'<div class="preco">{e(p["preco"])} <small>referência*</small></div>' if p.get("preco") else "")
+        para = " ".join(p.get("para", ["cao", "gato"]))
+        selo = (f'<div class="selo-prod" data-ate="{e(p.get("selo_ate", ""))}">{e(p["selo"])}</div>'
+                if p.get("selo") else "")
         itens.append(
-            f'<a class="item" id="{e(p["codigo"])}" href="{e(p["link_afiliado"])}" target="_blank" rel="noopener sponsored" '
+            f'<a class="item" id="{e(p["codigo"])}" data-para="{e(para)}" data-ate="{e(p.get("selo_ate", "") if p.get("selo") else "")}" href="{e(p["link_afiliado"])}" target="_blank" rel="noopener sponsored" '
             f'data-busca="{e((p["codigo"] + " " + p["nome"] + " " + p.get("descricao", "")).lower())}">'
-            f'{visual}<div class="info"><div class="topo"><div class="nome">{e(p["nome"])}</div>'
+            f'{visual}<div class="info">{selo}<div class="topo"><div class="nome">{e(p["nome"])}</div>'
             f'<div class="cod">{e(p["codigo"])}</div></div><div class="desc">{e(p.get("descricao", ""))}</div>'
             f'{texto_nota(p)}{preco}<div class="ver">Ver no Mercado Livre →</div></div></a>')
     lista = "\n".join(itens) or '<p class="tag">Produtos chegando em breve 🐾</p>'
@@ -198,6 +207,7 @@ def pagina_bio(cfg, produtos, foto_perfil=None, miniaturas=None):
 <header>{avatar}
 <h1>{e(marca)}</h1><p class="tag">{e(TAGLINE)}</p>
 <div class="botoes"><a class="btn" href="{e(insta)}" target="_blank" rel="noopener">📸 Seguir {e(perfil)}</a>
+<a class="btn zap" href="https://wa.me/?text={e(quote("Olha esses achadinhos pet do Mercado Livre 🐾 " + url))}" target="_blank" rel="noopener">Mandar pra um amigo</a>
 <a class="btn sec" href="#sobre">Quem somos</a></div></header>
 <div class="selos">
 <div class="selo"><b>🛒</b>Compra feita no Mercado Livre</div>
@@ -207,6 +217,8 @@ def pagina_bio(cfg, produtos, foto_perfil=None, miniaturas=None):
 uma comissão e o preço continua o mesmo pra você.</p>
 <h2>🔎 Achou o código no post?</h2>
 <input id="busca" type="search" placeholder="Ex.: PET05, colete, gato…" autocomplete="off" aria-label="Buscar produto por código ou nome">
+<div class="chips" role="group" aria-label="Filtrar por pet">
+<button class="chip on" data-f="">Todos</button><button class="chip" data-f="cao">🐶 Cães</button><button class="chip" data-f="gato">🐱 Gatos</button></div>
 <div id="lista">{lista}</div>
 <p class="vazio" id="vazio">Não achamos esse código 🐾 Confira no post ou chama a gente no direct.</p>
 <p class="desc" style="margin-top:4px">*Preço de referência do dia da indicação. Promoções mudam rápido: o valor final é o do Mercado Livre.</p>
@@ -218,11 +230,19 @@ uma comissão e o preço continua o mesmo pra você.</p>
 <p>Participamos do Programa de Afiliados do Mercado Livre. Não somos o vendedor dos produtos:
 preços, estoque, entrega e garantia são de responsabilidade do Mercado Livre e de cada vendedor.</p></footer>
 </main><script>
-const b=document.getElementById('busca'),v=document.getElementById('vazio');
+const b=document.getElementById('busca'),v=document.getElementById('vazio'),L=document.getElementById('lista');
+let pet='';
+// selo de temporada: na época, sobe para o topo; depois da data, some o selo e o item vai para o fim
+const hoje=new Date().toISOString().slice(0,10),itens=[...document.querySelectorAll('.item')];
+const peso=a=>!a.dataset.ate?1:(a.dataset.ate>=hoje?0:2);
+itens.forEach(a=>{{if(peso(a)===2){{const s=a.querySelector('.selo-prod');if(s)s.remove();}}}});
+itens.map((a,i)=>[peso(a),i,a]).sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(x=>L.appendChild(x[2]));
 function filtrar(){{const q=b.value.trim().toLowerCase();let n=0;
-document.querySelectorAll('.item').forEach(a=>{{const ok=a.dataset.busca.includes(q);a.style.display=ok?'':'none';if(ok)n++;}});
+itens.forEach(a=>{{const ok=a.dataset.busca.includes(q)&&(!pet||a.dataset.para.includes(pet));a.style.display=ok?'':'none';if(ok)n++;}});
 v.style.display=n?'none':'block';}}
 b.addEventListener('input',filtrar);
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{{
+document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));pet=c.dataset.f;filtrar();}}));
 const h=decodeURIComponent(location.hash.slice(1)).trim();
 if(h&&h!=='sobre'){{b.value=h;filtrar();const a=document.getElementById(h.toUpperCase());if(a)a.classList.add('destaque');}}
 </script></body></html>"""

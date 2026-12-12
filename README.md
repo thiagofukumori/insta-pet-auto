@@ -72,6 +72,13 @@ Campos opcionais em `data/products.json` para mostrar a nota real do anúncio (c
 "avaliacoes": 1234
 ```
 
+Outros campos opcionais por produto:
+
+- `"para": ["cao", "gato"]`: em quais filtros (Cães, Gatos) o produto aparece. Sem o campo, aparece nos dois.
+- `"selo": "Réveillon: fogos"` e `"selo_ate": "2027-01-01"`: etiqueta de temporada. Até essa data o produto sobe para o topo com o selo; depois o selo some e ele vai para o fim da lista, sem precisar republicar o site.
+
+A página também tem um botão "Mandar pra um amigo" (WhatsApp).
+
 Link direto para um produto: `site_url/#PET05` (filtra e destaca o produto).
 
 ## Uso no dia a dia
