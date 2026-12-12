@@ -1,0 +1,4 @@
+# Configuração do Cloudflare Pages: publica a pasta docs/ (página da bio, prévia e mídias)
+name = "achadinhos4patas"
+pages_build_output_dir = "docs"
+compatibility_date = "2026-12-01"
