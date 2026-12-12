@@ -1,0 +1,85 @@
+name: Vídeo de IA (piloto)
+
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Código do produto (ex.: PET12)"
+        required: true
+        default: "PET12"
+      destino:
+        description: "piloto = só para aprovar; produto = entra no próximo Reel do produto"
+        type: choice
+        options: [piloto, produto]
+        default: piloto
+      cena:
+        description: "Cena em inglês (opcional; vazio usa a sugestão do script)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escrita-repo
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji ffmpeg
+          pip install -q pillow
+      - name: Baixar fotos dos produtos
+        run: python scripts/baixar_fotos.py
+      - name: Gerar vídeo com IA
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COD: ${{ inputs.codigo }}
+          DESTINO: ${{ inputs.destino }}
+          CENA: ${{ inputs.cena }}
+        run: |
+          test -n "$GEMINI_API_KEY" || { echo "Falta o segredo GEMINI_API_KEY"; exit 1; }
+          python scripts/video_ia.py "$COD" --destino "$DESTINO" --cena "$CENA"
+      - name: Montar prévia do Reel com o vídeo de IA
+        if: inputs.destino == 'piloto'
+        env:
+          COD: ${{ inputs.codigo }}
+        run: |
+          python - <<'PY'
+          import copy, json, os, shutil, sys
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          import render, reel
+          cod = os.environ["COD"].upper()
+          clipe = Path("assets/ia-piloto") / f"{cod}.mp4"
+          render.videos_produto = lambda c: [clipe] if c == cod else []
+          cfg = json.loads(Path("data/config.json").read_text(encoding="utf-8"))
+          produtos = {p["codigo"]: p for p in json.loads(Path("data/products.json").read_text(encoding="utf-8"))}
+          posts = json.loads(Path("data/posts.json").read_text(encoding="utf-8"))
+          base = next((p for p in posts if p.get("formato") == "reels" and p["produtos"] == [cod]
+                       and p["reel"].get("tipo") != "dica"), None)
+          post = copy.deepcopy(base) if base else {"tema": "geral", "produtos": [cod],
+              "reel": {"gancho": produtos[cod]["nome"], "pontos": []}}
+          post["id"] = f"piloto-ia-{cod}"
+          reel.gerar(post, cfg, produtos, render.chrome_bin())
+          pasta = render.MIDIA / post["id"]
+          shutil.move(str(pasta / "reel.mp4"), f"assets/ia-piloto/{cod}-reel.mp4")
+          shutil.rmtree(pasta)
+          PY
+      - name: Salvar no repositório
+        run: |
+          git config user.name "bot-instagram"
+          git config user.email "bot-instagram@users.noreply.github.com"
+          git add assets/ia-piloto assets/produtos
+          git diff --cached --quiet && exit 0
+          git commit -m "Vídeo de IA: ${{ inputs.codigo }} (${{ inputs.destino }})"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done

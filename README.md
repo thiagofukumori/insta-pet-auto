@@ -97,3 +97,11 @@ pip install pillow
 python scripts/render.py      # precisa do Google Chrome
 python scripts/build_site.py
 ```
+
+## Vídeos de IA a partir do anúncio (piloto)
+
+`scripts/video_ia.py` usa a foto real do anúncio como referência e gera um vídeo curto estilo UGC
+(pessoa usando o produto com o pet) pelo Gemini Omni Flash. Precisa do segredo `GEMINI_API_KEY`
+(chave do Google AI Studio com faturamento ativo). Rode pelo workflow **Vídeo de IA (piloto)**:
+com destino `piloto` o vídeo e uma prévia do Reel vão para `assets/ia-piloto/`, sem entrar nos posts;
+com destino `produto` o vídeo vai para `assets/produtos/<COD>/ia-1.mp4` e passa a ser usado no Reel.
