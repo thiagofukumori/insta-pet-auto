@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /previa.html
+Disallow: /media/
+
+Sitemap: https://achadinhos4patas.pages.dev/sitemap.xml
