@@ -17,7 +17,9 @@ import base64
 import json
 import os
 import sys
+import subprocess
 import time
+from datetime import datetime, timedelta, timezone
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -115,6 +117,41 @@ def baixar_uri(uri):
     return chamar(uri, metodo="GET")
 
 
+GASTOS = RAIZ / "data/gastos_ia.json"
+USD_POR_SEG = float(os.environ.get("USD_POR_SEG", "0.07"))   # estimativa do preço do Gemini Omni Flash
+BRL_POR_USD = float(os.environ.get("BRL_POR_USD", "5.5"))     # câmbio aproximado para o resumo
+BRT = timezone(timedelta(hours=-3))
+
+
+def carregar_gastos():
+    return json.loads(GASTOS.read_text(encoding="utf-8")) if GASTOS.exists() else []
+
+
+def gasto_mes(gastos, mes):
+    return sum(g["custo_brl"] for g in gastos if g["data"].startswith(mes))
+
+
+def registrar(gastos, cod, segundos, destino):
+    agora = datetime.now(BRT)
+    custo_usd = round(segundos * USD_POR_SEG, 2)
+    gastos.append({"data": agora.strftime("%Y-%m-%d %H:%M"), "produto": cod, "destino": destino,
+                   "segundos": round(segundos, 1), "custo_usd": custo_usd,
+                   "custo_brl": round(custo_usd * BRL_POR_USD, 2)})
+    GASTOS.write_text(json.dumps(gastos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    mes = agora.strftime("%Y-%m")
+    print(f"custo estimado: US$ {custo_usd:.2f} (R$ {custo_usd * BRL_POR_USD:.2f}); "
+          f"total de {mes}: R$ {gasto_mes(gastos, mes):.2f}")
+
+
+def duracao(arquivo):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                        str(arquivo)], capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 8.0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("codigo")
@@ -122,6 +159,15 @@ def main():
     ap.add_argument("--cena", default="")
     ap.add_argument("--foto", default="", help="foto do anúncio a usar (padrão: a primeira)")
     a = ap.parse_args()
+
+    cfg = json.loads((RAIZ / "data/config.json").read_text(encoding="utf-8"))
+    limite = float(cfg.get("limite_ia_brl_mes", 20))
+    gastos = carregar_gastos()
+    mes = datetime.now(BRT).strftime("%Y-%m")
+    previsto = 8 * USD_POR_SEG * BRL_POR_USD
+    if gasto_mes(gastos, mes) + previsto > limite:
+        sys.exit(f"Limite mensal de vídeos de IA atingido: R$ {gasto_mes(gastos, mes):.2f} gastos em {mes}, "
+                 f"limite R$ {limite:.2f} (data/config.json, limite_ia_brl_mes). Nada foi gerado.")
 
     cod = a.codigo.upper()
     produtos = {p["codigo"]: p for p in json.loads((RAIZ / "data/products.json").read_text(encoding="utf-8"))}
@@ -162,6 +208,7 @@ def main():
         saida = pasta / "ia-1.mp4"
     saida.parent.mkdir(parents=True, exist_ok=True)
     saida.write_bytes(video)
+    registrar(gastos, cod, duracao(saida), a.destino)
     (saida.with_suffix(".txt")).write_text(f"modelo: {MODELO}\nfoto: {foto.name}\nprompt: {prompt}\n",
                                            encoding="utf-8")
     print(f"ok: {saida.relative_to(RAIZ)} ({len(video) // 1024} KB)")
