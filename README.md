@@ -61,6 +61,19 @@ Coloque os arquivos em `assets/produtos/<CÓDIGO>/` (ex.: `assets/produtos/PET05
 
 Cada produto tem um Reel às 12h no dia do seu carrossel (posts com `"formato": "reels"`).
 
+## Página da bio (confiança e SEO)
+
+`scripts/build_site.py` gera a página com foto de perfil, selos de confiança, aviso de afiliado, busca por código, foto e preço de referência de cada produto, "Quem somos", perguntas frequentes, dados estruturados (schema.org), `robots.txt` e `sitemap.xml`. Os textos ficam no topo do script (`TAGLINE`, `SOBRE`, `FAQ`).
+
+Campos opcionais em `data/products.json` para mostrar a nota real do anúncio (copie do Mercado Livre, nunca invente):
+
+```json
+"nota": 4.8,
+"avaliacoes": 1234
+```
+
+Link direto para um produto: `site_url/#PET05` (filtra e destaca o produto).
+
 ## Uso no dia a dia
 
 - **Revisar**: abra `site_url/previa.html`.
