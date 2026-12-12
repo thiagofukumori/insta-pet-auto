@@ -272,6 +272,63 @@
     "erro": "horário passou antes do token ser configurado"
   },
   {
+    "id": "2027-01-10-tapete-higienico",
+    "quando": "2026-12-11T22:45:00-03:00",
+    "tema": "verao",
+    "produtos": [
+      "PET14"
+    ],
+    "slides": [
+      {
+        "tipo": "capa",
+        "titulo": "Tapete higiênico",
+        "subtitulo": "Lavável ou descartável?",
+        "emoji": "🧻",
+        "foto": "PET14"
+      },
+      {
+        "tipo": "lista",
+        "titulo": "Lavável",
+        "itens": [
+          "Mais econômico a longo prazo",
+          "Menos lixo",
+          "Precisa lavar com frequência"
+        ]
+      },
+      {
+        "tipo": "lista",
+        "titulo": "Descartável",
+        "itens": [
+          "Mais prático",
+          "Pacote grande sai mais barato por unidade",
+          "Bom para filhotes"
+        ]
+      },
+      {
+        "tipo": "produto",
+        "codigo": "PET14"
+      },
+      {
+        "tipo": "cta",
+        "codigos": [
+          "PET14"
+        ]
+      }
+    ],
+    "legenda": "🧻 Tapete higiênico: lavável ou descartável?\n\nOs dois funcionam, depende da sua rotina. Comprar pacote grande ou lavável costuma sair bem mais em conta.\n\n🔗 Link na bio, procure o código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
+    "hashtags": [
+      "#pets",
+      "#achadinhospet",
+      "#mercadolivre",
+      "#publi",
+      "#cachorros",
+      "#caesdoinstagram",
+      "#doglovers"
+    ],
+    "status": "agendado",
+    "ig_media_id": null
+  },
+  {
     "id": "2026-12-12-dica",
     "quando": "2026-12-12T09:00:00-03:00",
     "formato": "reels",
@@ -2649,63 +2706,6 @@
       "#reels",
       "#cachorros",
       "#filhote"
-    ],
-    "status": "agendado",
-    "ig_media_id": null
-  },
-  {
-    "id": "2027-01-10-tapete-higienico",
-    "quando": "2027-01-10T19:00:00-03:00",
-    "tema": "verao",
-    "produtos": [
-      "PET14"
-    ],
-    "slides": [
-      {
-        "tipo": "capa",
-        "titulo": "Tapete higiênico",
-        "subtitulo": "Lavável ou descartável?",
-        "emoji": "🧻",
-        "foto": "PET14"
-      },
-      {
-        "tipo": "lista",
-        "titulo": "Lavável",
-        "itens": [
-          "Mais econômico a longo prazo",
-          "Menos lixo",
-          "Precisa lavar com frequência"
-        ]
-      },
-      {
-        "tipo": "lista",
-        "titulo": "Descartável",
-        "itens": [
-          "Mais prático",
-          "Pacote grande sai mais barato por unidade",
-          "Bom para filhotes"
-        ]
-      },
-      {
-        "tipo": "produto",
-        "codigo": "PET14"
-      },
-      {
-        "tipo": "cta",
-        "codigos": [
-          "PET14"
-        ]
-      }
-    ],
-    "legenda": "🧻 Tapete higiênico: lavável ou descartável?\n\nOs dois funcionam, depende da sua rotina. Comprar pacote grande ou lavável costuma sair bem mais em conta.\n\n🔗 Link na bio, procure o código PET14.\n📌 Link de afiliado: posso ganhar uma comissão, sem custo extra pra você.",
-    "hashtags": [
-      "#pets",
-      "#achadinhospet",
-      "#mercadolivre",
-      "#publi",
-      "#cachorros",
-      "#caesdoinstagram",
-      "#doglovers"
     ],
     "status": "agendado",
     "ig_media_id": null
