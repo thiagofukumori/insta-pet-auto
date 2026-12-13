@@ -79,6 +79,7 @@ jobs:
         run: |
           git config user.name "bot-instagram"
           git config user.email "bot-instagram@users.noreply.github.com"
+          mkdir -p assets/ia-piloto && touch assets/ia-piloto/.gitkeep
           git add assets/ia-piloto assets/produtos data/gastos_ia.json
           git diff --cached --quiet && exit 0
           git commit -m "Vídeo de IA: ${{ inputs.codigo }} (${{ inputs.destino }})"

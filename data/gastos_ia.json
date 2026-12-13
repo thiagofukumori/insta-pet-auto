@@ -6,5 +6,13 @@
     "segundos": 8.0,
     "custo_usd": 0.56,
     "custo_brl": 3.08
+  },
+  {
+    "data": "2026-12-13 19:42",
+    "produto": "PET08",
+    "destino": "produto (perdido: erro ao salvar no repositório)",
+    "segundos": 8.0,
+    "custo_usd": 0.56,
+    "custo_brl": 3.08
   }
 ]
