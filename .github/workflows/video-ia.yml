@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: escrita-repo
@@ -84,3 +85,8 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Vídeo de IA: ${{ inputs.codigo }} (${{ inputs.destino }})"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q && break; sleep 5; done
+      - name: Atualizar o Reel do produto
+        if: inputs.destino == 'produto'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run gerar-conteudo.yml --ref main
