@@ -9,6 +9,11 @@
       "em": "2026-12-13T22:45+00:00",
       "followers_count": 53,
       "media_count": 8
+    },
+    {
+      "em": "2026-12-14T22:45+00:00",
+      "followers_count": 53,
+      "media_count": 11
     }
   ],
   "posts": {
@@ -24,6 +29,11 @@
         },
         {
           "horas": 45.0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "horas": 69.0,
           "likes": 0,
           "comments": 0
         }
@@ -43,6 +53,11 @@
           "horas": 34.0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "horas": 58.0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
@@ -58,6 +73,11 @@
         },
         {
           "horas": 31.6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "horas": 55.6,
           "likes": 0,
           "comments": 0
         }
@@ -77,6 +97,11 @@
           "horas": 24.7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "horas": 48.7,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
@@ -94,6 +119,11 @@
           "horas": 24.2,
           "likes": 1,
           "comments": 0
+        },
+        {
+          "horas": 48.2,
+          "likes": 1,
+          "comments": 0
         }
       ]
     },
@@ -104,6 +134,11 @@
       "leituras": [
         {
           "horas": 10.6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "horas": 34.6,
           "likes": 0,
           "comments": 0
         }
@@ -118,6 +153,11 @@
           "horas": 7.7,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "horas": 31.7,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
@@ -128,6 +168,47 @@
       "leituras": [
         {
           "horas": 0.6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "horas": 24.6,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    "2026-12-14-dica": {
+      "tipo": "reel-dica",
+      "permalink": "https://www.instagram.com/reel/Dg7amRnsEkW/",
+      "publicado_em": "2026-12-14T12:07:24+0000",
+      "leituras": [
+        {
+          "horas": 10.6,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    "2026-12-09-reel-pet01": {
+      "tipo": "reel-slideshow",
+      "permalink": "https://www.instagram.com/reel/Dg7w9R6zRZH/",
+      "publicado_em": "2026-12-14T15:22:47+0000",
+      "leituras": [
+        {
+          "horas": 7.4,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    "2026-12-14-presentes-por-faixa-de-preco": {
+      "tipo": "carrossel",
+      "permalink": "https://www.instagram.com/p/Dg8fMYDF1L7/",
+      "publicado_em": "2026-12-14T22:06:21+0000",
+      "leituras": [
+        {
+          "horas": 0.7,
           "likes": 0,
           "comments": 0
         }
