@@ -845,8 +845,10 @@
       "#natalpet",
       "#pets"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18167120476493651",
+    "publicado_em": "2026-12-16T12:05:53+00:00",
+    "story_id": "18664379485001592"
   },
   {
     "id": "2026-12-10-reel-pet02",
