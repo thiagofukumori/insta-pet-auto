@@ -874,8 +874,10 @@
       "#presentepet",
       "#pets"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18112509440337670",
+    "publicado_em": "2026-12-16T15:06:08+00:00",
+    "story_id": "18082030358463338"
   },
   {
     "id": "2026-12-16-foto-de-natal-com-pet",
