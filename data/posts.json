@@ -990,8 +990,10 @@
       "#caminhapet",
       "#pets"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18024153314958206",
+    "publicado_em": "2026-12-17T15:05:56+00:00",
+    "story_id": "18149920702593659"
   },
   {
     "id": "2026-12-17-presentes-para-gatos",
