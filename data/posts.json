@@ -1075,8 +1075,10 @@
       "#gatos",
       "#reels"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18084383600732815",
+    "publicado_em": "2026-12-18T12:06:06+00:00",
+    "story_id": "18022647725993401"
   },
   {
     "id": "2026-12-18-ainda-da-tempo",
