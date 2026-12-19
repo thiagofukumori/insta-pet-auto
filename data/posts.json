@@ -1160,8 +1160,10 @@
       "#natalpet",
       "#pets"
     ],
-    "status": "agendado",
-    "ig_media_id": null
+    "status": "publicado",
+    "ig_media_id": "18077872409787134",
+    "publicado_em": "2026-12-19T12:05:58+00:00",
+    "story_id": "18659754127046984"
   },
   {
     "id": "2026-12-20-dica",
