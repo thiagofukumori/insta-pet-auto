@@ -3,7 +3,7 @@
   "nome_marca": "Achadinhos 4 Patas",
   "site_url": "https://achadinhos4patas.pages.dev",
   "fuso": "-03:00",
-  "publicacao_pausada": false,
+  "publicacao_pausada": true,
   "ig_user_id": "17841407143135159",
   "stories": true,
   "limite_ia_brl_mes": 20
